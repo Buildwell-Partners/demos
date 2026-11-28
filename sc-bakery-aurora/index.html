@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>SC Bakery (Seasons Creations) | Family Bakery in Aurora, CO</title>
+<meta name="description" content="SC Bakery (Seasons Creations Bakery), 15200 E Iliff Ave, Aurora: croissants, cinnamon rolls, sticky buns, mini quiches and homemade dog treats. Open Fridays &amp; Saturdays. Call (720) 772-0251 to pre-order.">
+<meta name="theme-color" content="#7a3e1d">
+<style>
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"Fraunces";src:url(fonts/fraunces-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Nunito";src:url(fonts/nunito-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--cinn:#7a3e1d;--cinn-d:#4f2812;--butter:#f6d98b;--butter-l:#fcefcb;--cream:#fff8ec;--berry:#b23a48;--sage:#7f9a6d;--ink:#2b1d14;--muted:#6c5848;--line:#ecdcc0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Nunito",system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:700;line-height:1.05;letter-spacing:-.015em}
+h2{font-size:clamp(2.2rem,5vw,3.3rem);color:var(--cinn-d)}
+h3{font-size:1.35rem}
+.kicker{font-family:"Fraunces";font-style:italic;font-weight:500;font-size:1.15rem;color:var(--berry);display:block;margin-bottom:.4rem}
+.lead{color:var(--muted);max-width:60ch;margin-top:1rem;font-size:1.08rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;padding:.9rem 1.45rem;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;font-family:inherit;font-size:1rem;cursor:pointer;transition:transform .15s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-cinn{background:var(--cinn);color:#fff}
+.btn-out{border-color:var(--cinn);color:var(--cinn)}
+.btn-butter{background:var(--butter);color:var(--cinn-d)}
+header{position:sticky;top:0;z-index:20;background:rgba(255,248,236,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:1rem}
+.brand{display:flex;align-items:center;gap:.6rem;text-decoration:none}
+.brand svg{width:44px;height:44px;flex:none}
+.brand b{font-family:"Fraunces";font-size:1.5rem;color:var(--cinn-d);line-height:1;display:block}
+.brand small{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.nav ul{display:flex;gap:1.6rem;list-style:none;font-weight:700;font-size:.95rem}
+.nav ul a{text-decoration:none;color:var(--muted)}.nav ul a:hover{color:var(--berry)}
+.nav .btn{padding:.55rem 1rem}
+@media(max-width:860px){.nav ul{display:none}}
+@media(max-width:430px){.nav .btn span{display:none}.nav .btn{padding:.6rem .75rem}.brand b{font-size:1.3rem}}
+.hero{background:radial-gradient(circle at 85% 20%,var(--butter-l),transparent 45%),radial-gradient(circle at 10% 100%,#f8e3d0,transparent 40%),var(--cream);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4.5rem 0 4rem}
+.hero h1{font-size:clamp(2.7rem,6vw,4.3rem);color:var(--cinn-d)}
+.hero h1 em{font-style:italic;font-weight:500;color:var(--berry)}
+.cta{display:flex;flex-wrap:wrap;gap:.9rem;margin-top:1.8rem}
+.open{display:inline-flex;align-items:center;gap:.6rem;background:#fff;border:1px dashed var(--cinn);border-radius:999px;padding:.45rem 1rem;font-weight:700;color:var(--cinn);margin-bottom:1.2rem;font-size:.92rem}
+.open i{width:9px;height:9px;border-radius:50%;background:var(--sage);display:block}
+.stats{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2rem}
+.stats b{display:block;font-family:"Fraunces";font-size:2rem;color:var(--cinn);line-height:1}
+.stats span{font-size:.88rem;color:var(--muted)}
+.bake{width:100%;max-width:430px;margin-inline:auto}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr;padding:2.8rem 0}.bake{max-width:290px}}
+.scallop{height:22px;background:radial-gradient(circle at 50% 0,var(--cinn) 11px,transparent 12px) 0 0/24px 22px}
+section{padding:5rem 0}
+.menu{background:var(--cinn);color:#fff}
+.menu h2{color:#fff}.menu .kicker{color:var(--butter)}
+.menu .lead{color:#f1dccb}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;margin-top:2.4rem}
+.col{background:rgba(255,255,255,.06);border:1px solid rgba(246,217,139,.3);border-radius:22px;padding:1.7rem}
+.col h3{color:var(--butter);display:flex;align-items:center;gap:.6rem}
+.col h3 svg{width:28px;height:28px}
+.col ul{list-style:none;margin-top:1rem;display:grid;gap:.55rem}
+.col li{display:flex;justify-content:space-between;gap:1rem;border-bottom:1px dotted rgba(246,217,139,.35);padding-bottom:.45rem;color:#f6e7da}
+.col li small{color:var(--butter);font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;white-space:nowrap}
+.menu .note{margin-top:1.6rem;color:#e6cdb8;font-size:.9rem}
+@media(max-width:880px){.cols{grid-template-columns:1fr}}
+.pups{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:center}
+.pups p{color:var(--muted);margin-top:1rem}
+.bone{background:var(--butter-l);border-radius:28px;padding:2.4rem;display:grid;place-items:center;border:2px dashed var(--butter)}
+.bone svg{width:100%;max-width:300px}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.3rem}
+.tags span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .9rem;font-weight:700;font-size:.88rem;color:var(--cinn)}
+@media(max-width:860px){.pups{grid-template-columns:1fr}.bone{order:-1}}
+.love{background:#fff;border-block:1px solid var(--line)}
+.love-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.2rem}
+.rate{text-align:center;border:1px solid var(--line);border-radius:22px;padding:1.8rem;background:var(--cream)}
+.rate b{font-family:"Fraunces";font-size:3.2rem;color:var(--cinn);line-height:1;display:block}
+.stars{color:#e0a325;font-size:1.3rem;letter-spacing:.12em}
+.rate p{color:var(--muted);font-size:.93rem;margin-top:.3rem}
+.saying{grid-column:span 1;border-radius:22px;padding:1.8rem;background:var(--berry);color:#fff}
+.saying h3{font-size:1.4rem}
+.saying ul{margin-top:.9rem;padding-left:1.1rem;display:grid;gap:.4rem;color:#fde7ea}
+@media(max-width:860px){.love-grid{grid-template-columns:1fr}}
+.visit-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:2.6rem;margin-top:2rem;align-items:start}
+.hours{width:100%;border-collapse:collapse;background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.hours td{padding:.7rem 1.1rem;border-bottom:1px solid var(--line)}
+.hours tr:last-child td{border-bottom:0}
+.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.on td{background:var(--butter-l);color:var(--cinn-d)}
+.hours tr.off td:last-child{color:var(--muted);font-weight:600}
+.addr{margin-top:1.4rem;display:grid;gap:.9rem}
+.addr div{display:flex;gap:.8rem;align-items:flex-start}
+.addr svg{width:22px;height:22px;flex:none;color:var(--berry);margin-top:.2rem}
+.small{font-size:.86rem;color:var(--muted);margin-top:1rem}
+.map{border-radius:22px;overflow:hidden;border:1px solid var(--line);background:#f1e6d4}
+.map iframe{width:100%;height:410px;border:0;display:block}
+@media(max-width:860px){.visit-grid{grid-template-columns:1fr}.map iframe{height:300px}}
+.order{background:var(--butter-l)}
+.order-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:3rem;align-items:start}
+.big-phone{font-family:"Fraunces";font-size:clamp(2.2rem,6vw,3rem);font-weight:700;color:var(--cinn);text-decoration:none;display:inline-block;margin-top:1rem}
+form{background:#fff;border:1px solid var(--line);border-radius:22px;padding:1.7rem;display:grid;gap:1rem}
+label{font-weight:700;font-size:.9rem;display:grid;gap:.35rem}
+input,textarea,select{font:inherit;font-weight:400;padding:.75rem .85rem;border:1px solid #dcc8a6;border-radius:12px;background:var(--cream);color:var(--ink);width:100%}
+textarea{min-height:100px;resize:vertical}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.form-msg{font-size:.9rem;color:var(--berry);font-weight:700;min-height:1.2em}
+@media(max-width:860px){.order-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.row2{grid-template-columns:1fr}}
+footer{background:var(--cinn-d);color:#e9d3c0;padding:2.8rem 0 2rem;font-size:.93rem}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.8rem}
+footer b{font-family:"Fraunces";font-size:1.5rem;color:#fff}
+footer a{color:var(--butter)}
+.disclaimer{margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid #6b3a1f;font-size:.76rem;color:#c4a68e}
+:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Bakery","name":"SC Bakery","alternateName":"Seasons Creations Bakery","telephone":"+1-720-772-0251","address":{"@type":"PostalAddress","streetAddress":"15200 E Iliff Ave, Ste B","addressLocality":"Aurora","addressRegion":"CO","postalCode":"80014","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"07:00","closes":"14:00"}],"sameAs":["https://www.yelp.com/biz/sc-bakery-aurora"]}
+</script>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#top" aria-label="SC Bakery home">
+   <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#7a3e1d"/><path d="M22 22m-11 0a11 11 0 1 0 22 0a11 11 0 1 0-22 0M22 22m-7 0a7 7 0 1 1 14 0a7 7 0 1 1-14 0M22 22m-3 0a3 3 0 1 0 6 0" fill="none" stroke="#f6d98b" stroke-width="2.2" stroke-linecap="round"/></svg>
+   <span><b>SC Bakery</b><small>Seasons Creations · Aurora</small></span>
+  </a>
+  <ul>
+   <li><a href="#menu">Bakes</a></li>
+   <li><a href="#pups">For pups</a></li>
+   <li><a href="#visit">Hours</a></li>
+   <li><a href="#order">Pre-order</a></li>
+  </ul>
+  <a class="btn btn-cinn" href="tel:+17207720251"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>(720) 772-0251</span></a>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" aria-labelledby="h1">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="open"><i></i>Fresh bakes Fridays &amp; Saturdays</span>
+   <h1 id="h1">Flaky croissants, warm cinnamon rolls &amp; <em>treats for the dog, too.</em></h1>
+   <p class="lead">SC Bakery, also known as Seasons Creations Bakery, is a small family-owned bakery on E Iliff Ave in Aurora. Come early on the weekend, or call ahead to pre-order.</p>
+   <div class="cta">
+    <a class="btn btn-cinn" href="tel:+17207720251"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call to order</a>
+    <a class="btn btn-out" href="#order">Pre-order online</a>
+   </div>
+   <div class="stats">
+    <div><b>5.0★</b><span>Yelp · 43 reviews</span></div>
+    <div><b>5.0★</b><span>Google rating</span></div>
+    <div><b>Family</b><span>owned &amp; run</span></div>
+   </div>
+  </div>
+  <svg class="bake" viewBox="0 0 400 360" role="img" aria-label="Illustration of a croissant and a cinnamon roll on a plate">
+   <defs><linearGradient id="cr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9a95a"/><stop offset="1" stop-color="#b8692a"/></linearGradient><radialGradient id="cn" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#e8b878"/><stop offset="1" stop-color="#a8622c"/></radialGradient></defs>
+   <circle cx="200" cy="180" r="170" fill="#fcefcb"/>
+   <ellipse cx="200" cy="268" rx="170" ry="34" fill="#fff" stroke="#ecdcc0" stroke-width="3"/>
+   <ellipse cx="200" cy="264" rx="130" ry="22" fill="none" stroke="#f3e6cf" stroke-width="2"/>
+   <g transform="translate(70 150)">
+    <path d="M10 95C0 70 20 40 60 26c40-14 80-14 112 4 26 15 38 42 26 64-30-8-70-12-110-10S30 101 10 95z" fill="url(#cr)"/>
+    <path d="M60 28c4 22 4 46-2 70M100 18c6 26 6 54 0 80M142 26c4 24 2 46-6 68" stroke="#8a4a1c" stroke-width="3" fill="none" stroke-linecap="round" opacity=".55"/>
+    <path d="M30 60c30-14 90-22 140-6" stroke="#fff" stroke-width="4" fill="none" opacity=".35" stroke-linecap="round"/>
+   </g>
+   <g transform="translate(232 158)">
+    <circle cx="54" cy="58" r="56" fill="url(#cn)"/>
+    <path d="M54 58m-6 0a6 6 0 1 1 12 0a14 14 0 1 1-28 0a22 22 0 1 1 44 0a30 30 0 1 1-60 0a38 38 0 1 1 76 0" fill="none" stroke="#7a3e1d" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M18 36c10 8 20 4 28 10s18 2 26 8 18 0 22 8M14 66c12-4 20 6 30 2s18 4 28 0 16 6 24 2" stroke="#fffaf0" stroke-width="6" fill="none" stroke-linecap="round"/>
+   </g>
+   <g fill="#b23a48"><circle cx="90" cy="70" r="5"/><circle cx="320" cy="90" r="4"/><circle cx="340" cy="230" r="3"/></g>
+   <g fill="#7f9a6d"><circle cx="60" cy="210" r="4"/><circle cx="300" cy="50" r="3"/></g>
+  </svg>
+ </div>
+</section>
+<div class="scallop" aria-hidden="true"></div>
+
+<section class="menu" id="menu" aria-labelledby="m-h" style="padding-top:3.5rem">
+ <div class="wrap">
+  <span class="kicker">From the bakery case</span>
+  <h2 id="m-h">What customers come back for</h2>
+  <p class="lead">The case changes with what's baked that week. These are the favorites people mention most.</p>
+  <div class="cols">
+   <div class="col">
+    <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 15c2-5 6-8 9-8s7 3 9 8c-3-1-6-1.5-9-1.5S6 14 3 15zM8 9l1 5M12 7v6.5M16 9l-1 5"/></svg>Croissants</h3>
+    <ul>
+     <li>Chocolate croissant <small>Favorite</small></li>
+     <li>Chocolate chip cookie croissant</li>
+     <li>Almond croissant</li>
+     <li>Powdered sugar croissant</li>
+     <li>Ham &amp; cheese croissant <small>Savory</small></li>
+    </ul>
+   </div>
+   <div class="col">
+    <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 12m-2 0a2 2 0 1 1 4 0a5 5 0 1 1-10 0"/></svg>Sweet rolls</h3>
+    <ul>
+     <li>Cinnamon rolls <small>Must-try</small></li>
+     <li>Sweet rolls</li>
+     <li>Sticky buns</li>
+     <li>Bear claws</li>
+    </ul>
+   </div>
+   <div class="col">
+    <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 14h16l-2 5H6zM6 14c0-4 3-7 6-7s6 3 6 7"/></svg>Savory</h3>
+    <ul>
+     <li>Mini quiches</li>
+     <li>Ham &amp; cheese croissant</li>
+    </ul>
+    <p style="margin-top:1.2rem;color:#f1dccb;font-size:.95rem">Ordering for a group or an occasion? Call ahead and ask what's available.</p>
+   </div>
+  </div>
+  <p class="note">Selection varies week to week. Call (720) 772-0251 for what's in the case and current prices.</p>
+ </div>
+</section>
+
+<section id="pups" aria-labelledby="p-h">
+ <div class="wrap pups">
+  <div class="bone">
+   <svg viewBox="0 0 300 220" role="img" aria-label="Illustration of a dog bone treat and a small dog cake with a candle">
+    <g transform="rotate(-12 150 110)"><path d="M70 90a24 24 0 1 1 30-30h100a24 24 0 1 1 30 30 24 24 0 1 1-30 30H100a24 24 0 1 1-30-30z" fill="#e3a868" stroke="#7a3e1d" stroke-width="4"/><text x="150" y="98" text-anchor="middle" font-family="Fraunces,Georgia,serif" font-size="22" font-weight="700" fill="#7a3e1d">WOOF</text></g>
+    <rect x="180" y="150" width="90" height="50" rx="10" fill="#b23a48"/><rect x="180" y="150" width="90" height="14" rx="7" fill="#fcefcb"/><rect x="222" y="124" width="6" height="26" fill="#7f9a6d"/><path d="M225 110c6 6 6 12 0 14-6-2-6-8 0-14z" fill="#f6d98b"/>
+   </svg>
+  </div>
+  <div>
+   <span class="kicker">Not just for people</span>
+   <h2 id="p-h">Homemade dog treats &amp; pup birthday cakes</h2>
+   <p>SC Bakery also bakes for four-legged family members. Homemade stamped dog bones come in beef or chicken. Customers have even had dog birthday cakes made on short notice.</p>
+   <div class="tags"><span>Beef dog treats</span><span>Chicken dog treats</span><span>Dog birthday cakes</span></div>
+   <a class="btn btn-cinn" href="tel:+17207720251" style="margin-top:1.6rem">Call to order a pup cake</a>
+  </div>
+ </div>
+</section>
+
+<section class="love" aria-labelledby="l-h">
+ <div class="wrap">
+  <span class="kicker">Neighbors say</span>
+  <h2 id="l-h">A perfect score, two ways</h2>
+  <div class="love-grid">
+   <div class="rate"><b>5.0</b><div class="stars" aria-hidden="true">★★★★★</div><p>Yelp · 43 reviews</p></div>
+   <div class="rate"><b>5.0</b><div class="stars" aria-hidden="true">★★★★★</div><p>Google rating</p></div>
+   <div class="saying"><h3>What reviewers mention</h3><ul><li>Flaky, many-layered croissants</li><li>Cinnamon and sweet rolls</li><li>Homemade dog treats their dogs love</li><li>A cozy, family-run feel</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="visit" aria-labelledby="v-h">
+ <div class="wrap">
+  <span class="kicker">Come say hi</span>
+  <h2 id="v-h">Hours &amp; location</h2>
+  <div class="visit-grid">
+   <div>
+    <table class="hours" aria-label="Bakery hours">
+     <tr class="off"><td>Monday – Thursday</td><td>Closed</td></tr>
+     <tr class="on"><td>Friday</td><td>7 AM – 2 PM</td></tr>
+     <tr class="on"><td>Saturday</td><td>7 AM – 2 PM</td></tr>
+     <tr class="off"><td>Sunday</td><td>Closed</td></tr>
+    </table>
+    <p class="small">Small-batch bakery: favorites can sell out, and the schedule can vary some weeks. Call ahead to check or to pre-order.</p>
+    <div class="addr">
+     <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.5a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>15200 E Iliff Ave, Ste B<br>Aurora, CO 80014</span></div>
+     <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><a href="tel:+17207720251">(720) 772-0251</a></div>
+    </div>
+   </div>
+   <div class="map"><iframe title="Map to SC Bakery" loading="lazy" src="https://www.google.com/maps?q=15200%20E%20Iliff%20Ave%20Ste%20B%2C%20Aurora%2C%20CO%2080014&amp;output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section class="order" id="order" aria-labelledby="o-h">
+ <div class="wrap order-grid">
+  <div>
+   <span class="kicker">Pre-orders &amp; pick-up</span>
+   <h2 id="o-h">Save me a dozen!</h2>
+   <p class="lead">Want a box held for pick-up, or treats for a party? Call ahead, and the family will set it aside.</p>
+   <a class="big-phone" href="tel:+17207720251">(720) 772-0251</a>
+   <p style="margin-top:.6rem"><a href="https://www.yelp.com/biz/sc-bakery-aurora" style="color:var(--berry);font-weight:700">See photos &amp; reviews on Yelp →</a></p>
+  </div>
+  <form id="of" novalidate>
+   <div class="row2">
+    <label>Name<input name="name" autocomplete="name" required></label>
+    <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+   </div>
+   <div class="row2">
+    <label>Pick-up day<select name="day"><option>Friday</option><option>Saturday</option></select></label>
+    <label>For<select name="for"><option>People</option><option>Pups</option><option>Both!</option></select></label>
+   </div>
+   <label>What would you like?<textarea name="order" placeholder="e.g. 6 chocolate croissants, 4 cinnamon rolls"></textarea></label>
+   <button class="btn btn-cinn" type="submit">Send pre-order request</button>
+   <p class="form-msg" id="fm" role="status"></p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div><b>SC Bakery</b><p>Seasons Creations Bakery · Aurora, CO</p></div>
+   <div><p>15200 E Iliff Ave, Ste B, Aurora, CO 80014</p><p><a href="tel:+17207720251">(720) 772-0251</a></p></div>
+   <div><p>Fri &amp; Sat · 7 AM – 2 PM</p><p>Call ahead to confirm</p></div>
+  </div>
+  <p class="disclaimer">Concept preview prepared for SC Bakery by Buildwell Partners. Not the business's official website.</p>
+ </div>
+</footer>
+<script>
+document.getElementById('of').addEventListener('submit',function(e){e.preventDefault();document.getElementById('fm').textContent='Thanks! This is a preview form. For now, please call (720) 772-0251 to place your order.';});
+</script>
+</body>
+</html>
