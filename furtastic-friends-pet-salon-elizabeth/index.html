@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FURtastic Friends Pet Salon | Dog &amp; Cat Grooming in Elizabeth, CO</title>
+<meta name="description" content="FURtastic Friends Pet Salon in Elizabeth, Colorado: family-run grooming with 30+ years of experience, gentle care for senior and special-needs pets, all-natural shampoos, plus boarding. Call (303) 660-6077.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0f6b6b">
+<style>
+@font-face{font-family:Fredoka;font-weight:500;font-display:swap;src:url(fonts/fredoka-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:600;font-display:swap;src:url(fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;font-display:swap;src:url(fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:600;font-display:swap;src:url(fonts/nunito-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:700;font-display:swap;src:url(fonts/nunito-latin-700-normal.woff2) format("woff2")}
+:root{--teal:#0f6b6b;--teal2:#0b5050;--mint:#dff2ee;--sun:#ffc94a;--coral:#f0775a;--cream:#fffaf1;--ink:#1d3433;--muted:#557070;--line:#e3ece8;--r:20px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Nunito,system-ui,sans-serif;font-size:17px;line-height:1.65;color:var(--ink);background:var(--cream)}
+a{color:var(--teal)}
+h1,h2,h3{font-family:Fredoka,"Trebuchet MS",sans-serif;font-weight:600;line-height:1.1;margin:0 0 .5em;color:var(--teal2)}
+h2{font-size:clamp(2rem,4.6vw,2.9rem)}h3{font-size:1.35rem;font-weight:500}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.eyebrow{display:inline-block;font-weight:700;font-size:.85rem;color:var(--teal);background:var(--mint);padding:.35em .9em;border-radius:999px;margin:0 0 1em}
+.btn{display:inline-flex;align-items:center;gap:.55em;padding:.9em 1.55em;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .15s;border:2px solid transparent;font-size:1rem}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(15,107,107,.25)}
+.btn svg{width:18px;height:18px}
+.btn-sun{background:var(--sun);color:var(--ink)}.btn-teal{background:var(--teal);color:#fff}.btn-out{border-color:var(--teal);color:var(--teal);background:#fff}
+.skip{position:absolute;left:-999px}.skip:focus{left:10px;top:10px;background:#fff;padding:8px;z-index:9}
+header.top{position:sticky;top:0;z-index:5;background:rgba(255,250,241,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:.5em;text-decoration:none;font-family:Fredoka,sans-serif;font-weight:600;font-size:1.4rem;color:var(--teal2)}
+.brand svg{width:36px;height:36px}.brand span{color:var(--coral)}
+.nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}.nav ul a{text-decoration:none;color:var(--ink);font-weight:600;font-size:.95rem}
+@media(max-width:860px){.nav ul{display:none}}@media(max-width:600px){.nav>.btn{display:none}}.brand{white-space:nowrap}
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,var(--cream) 0,var(--mint) 100%)}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:72px;padding-bottom:84px}
+.hero h1{font-size:clamp(2.6rem,6vw,4.3rem)}
+.hero h1 .hl{color:var(--coral)}
+.hero .lead{font-size:1.15rem;color:var(--muted);max-width:32em;margin:0 0 1.8em}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:12px;margin-top:2em}
+.trust div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.6em 1em;font-size:.92rem;font-weight:600}
+.trust b{color:var(--coral);font-family:Fredoka,sans-serif;font-size:1.15rem;margin-right:.25em}
+.pup{justify-self:center;width:100%;max-width:420px}
+.pup svg{width:100%;height:auto;display:block}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:44px;padding-bottom:56px}.pup{max-width:290px}}
+.paws{position:absolute;inset:0;pointer-events:none;opacity:.5}
+section{padding:84px 0}
+.intro{text-align:center;max-width:700px;margin:0 auto 44px}.intro p{color:var(--muted)}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:900px){.svc{grid-template-columns:1fr 1fr}}@media(max-width:600px){.svc{grid-template-columns:1fr}}
+.svc>div{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:28px}
+.svc .ic{width:56px;height:56px;border-radius:18px;display:grid;place-items:center;margin-bottom:14px}
+.svc .ic svg{width:28px;height:28px}
+.svc p{margin:0;color:var(--muted);font-size:.98rem}
+.gentle{background:var(--teal);color:#e3f4f1}
+.gentle .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.gentle h2{color:#fff}.gentle .eyebrow{background:rgba(255,255,255,.14);color:var(--sun)}
+.checks{list-style:none;padding:0;margin:1.2em 0 0;display:grid;gap:12px}
+.checks li{display:flex;gap:.8em;align-items:flex-start}
+.checks li:before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:var(--sun);color:var(--ink);display:grid;place-items:center;font-weight:700}
+.bigstat{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:36px;text-align:center}
+.bigstat b{display:block;font-family:Fredoka,sans-serif;font-size:5rem;line-height:1;color:var(--sun)}
+.bigstat span{font-size:1.1rem}
+@media(max-width:860px){.gentle .wrap{grid-template-columns:1fr}}
+.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev>div{background:#fff;border-radius:var(--r);padding:28px;border:1px solid var(--line);text-align:center}
+.rev b{display:block;font-family:Fredoka,sans-serif;font-size:2.6rem;color:var(--teal);line-height:1}
+.rev .stars{color:#f2a900;letter-spacing:2px}
+.rev p{color:var(--muted);margin:.5em 0 0}
+@media(max-width:800px){.rev{grid-template-columns:1fr}}
+.visit{background:#fff;border-top:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:36px}
+.map{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);min-height:360px;background:#eee}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+table{border-collapse:collapse;width:100%;max-width:380px;margin-top:.6em}
+td{padding:.45em 0;border-bottom:1px dashed var(--line)}td:last-child{text-align:right;font-weight:700}
+tr.closed td:last-child{color:var(--muted);font-weight:400}
+dl{margin:0}dt{font-weight:700;color:var(--teal);margin-top:1.2em;font-size:.85rem;text-transform:uppercase;letter-spacing:.1em}dd{margin:.25em 0 0}
+@media(max-width:860px){.visit .wrap{grid-template-columns:1fr}}
+.contact{background:var(--mint)}
+.contact .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px}
+form{background:#fff;border-radius:24px;padding:30px;display:grid;gap:14px;box-shadow:0 20px 40px -24px rgba(15,107,107,.35)}
+label{font-size:.92rem;font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:1rem;padding:.75em .9em;border:1.5px solid #cfe2dc;border-radius:12px;background:var(--cream);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sun);outline-offset:1px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+footer{background:var(--teal2);color:#cde6e1;padding:44px 0 30px;font-size:.93rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}footer a{color:#fff}
+.disclaimer{max-width:1140px;margin:26px auto 0;padding:16px 20px 0;border-top:1px solid rgba(255,255,255,.14);font-size:.78rem;color:#a7cbc4}
+.mobile-call{display:none}
+@media(max-width:600px){.mobile-call{display:flex;position:fixed;bottom:14px;left:14px;right:14px;z-index:6;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.25)}footer{padding-bottom:90px}}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"LocalBusiness","additionalType":"https://schema.org/PetGroomer","name":"FURtastic Friends Pet Salon","telephone":"+1-303-660-6077","address":{"@type":"PostalAddress","streetAddress":"796 E Kiowa Ave","addressLocality":"Elizabeth","addressRegion":"CO","postalCode":"80107","addressCountry":"US"},"openingHours":"Tu-Sa 10:00-14:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"88"}}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap nav">
+  <a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#0f6b6b"/><g fill="#ffc94a"><ellipse cx="20" cy="25" rx="7" ry="6"/><circle cx="12" cy="17" r="3"/><circle cx="17" cy="12" r="3"/><circle cx="23" cy="12" r="3"/><circle cx="28" cy="17" r="3"/></g></svg><span style="color:inherit">FUR<span>tastic</span> Friends</span></a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#gentle">Gentle care</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Hours &amp; map</a></li></ul>
+  <a class="btn btn-teal" href="tel:+13036606077" style="padding:.55em 1.1em;font-size:.92rem">(303) 660-6077</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <svg class="paws" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#bfe3dc"><g transform="translate(80 470) rotate(-20)"><ellipse cx="0" cy="12" rx="14" ry="11"/><circle cx="-14" cy="-4" r="5"/><circle cx="-5" cy="-12" r="5"/><circle cx="6" cy="-12" r="5"/><circle cx="15" cy="-4" r="5"/></g><g transform="translate(160 400) rotate(-10)"><ellipse cx="0" cy="12" rx="14" ry="11"/><circle cx="-14" cy="-4" r="5"/><circle cx="-5" cy="-12" r="5"/><circle cx="6" cy="-12" r="5"/><circle cx="15" cy="-4" r="5"/></g><g transform="translate(1120 120) rotate(20)"><ellipse cx="0" cy="12" rx="14" ry="11"/><circle cx="-14" cy="-4" r="5"/><circle cx="-5" cy="-12" r="5"/><circle cx="6" cy="-12" r="5"/><circle cx="15" cy="-4" r="5"/></g></g></svg>
+  <div class="wrap" style="position:relative">
+    <div>
+      <p class="eyebrow">Family-run pet salon · Elizabeth, Colorado</p>
+      <h1>Fresh, fluffy &amp; <span class="hl">so happy</span> to see you.</h1>
+      <p class="lead">Dog and cat grooming with more than 30 years of experience, gentle hands for senior and special-needs pets, and all-natural shampoos. Boarding too.</p>
+      <div class="actions">
+        <a class="btn btn-sun" href="tel:+13036606077"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>Call to book</a>
+        <a class="btn btn-out" href="#contact">Request an appointment</a>
+      </div>
+      <div class="trust"><div><b>4.7★</b>88 Google reviews</div><div><b>30+</b>years grooming</div></div>
+    </div>
+    <div class="pup" aria-hidden="true">
+      <svg viewBox="0 0 320 300">
+        <circle cx="160" cy="160" r="135" fill="#ffc94a"/>
+        <circle cx="160" cy="160" r="135" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="2 14" stroke-linecap="round"/>
+        <g>
+          <path d="M92 118c-26-6-40 30-30 66 6 22 26 22 32 6z" fill="#8a5a3c"/>
+          <path d="M228 118c26-6 40 30 30 66-6 22-26 22-32 6z" fill="#8a5a3c"/>
+          <ellipse cx="160" cy="160" rx="78" ry="74" fill="#d9a066"/>
+          <ellipse cx="160" cy="196" rx="46" ry="36" fill="#f6e2c6"/>
+          <circle cx="130" cy="150" r="9" fill="#1d3433"/><circle cx="190" cy="150" r="9" fill="#1d3433"/>
+          <circle cx="133" cy="147" r="3" fill="#fff"/><circle cx="193" cy="147" r="3" fill="#fff"/>
+          <ellipse cx="160" cy="180" rx="14" ry="10" fill="#1d3433"/>
+          <path d="M146 198c8 10 20 10 28 0" stroke="#1d3433" stroke-width="4" fill="none" stroke-linecap="round"/>
+          <path d="M152 204c0 14 16 14 16 0" fill="#f0775a"/>
+          <path d="M120 230c20 14 60 14 80 0l-6 18c-20 8-48 8-68 0z" fill="#0f6b6b"/>
+          <circle cx="160" cy="246" r="8" fill="#ffc94a" stroke="#0b5050" stroke-width="3"/>
+        </g>
+        <g fill="#fff"><circle cx="70" cy="70" r="12" opacity=".9"/><circle cx="92" cy="54" r="7" opacity=".8"/><circle cx="252" cy="78" r="10" opacity=".9"/><circle cx="268" cy="100" r="6" opacity=".8"/><circle cx="58" cy="236" r="8" opacity=".8"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="intro"><span class="eyebrow">What we do</span><h2>Grooming, boarding &amp; a little extra love</h2><p>Small-town service for dogs and cats across Elizabeth and the surrounding Elbert County area.</p></div>
+    <div class="svc">
+      <div><div class="ic" style="background:#fff1cc;color:#b07a00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h16v3a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5zM6 12V6a2 2 0 0 1 4 0"/><circle cx="14" cy="6" r="1"/><circle cx="17" cy="8" r="1"/></svg></div><h3>Bath &amp; brush</h3><p>A thorough wash with all-natural shampoos, then a dry and brush-out to leave coats clean and soft.</p></div>
+      <div><div class="ic" style="background:var(--mint);color:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Breed-specific cuts</h3><p>Full grooms and trims styled for your pet's breed and coat, or simply the way you like it.</p></div>
+      <div><div class="ic" style="background:#ffe1d8;color:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="15" rx="5" ry="4"/><circle cx="6" cy="9" r="2"/><circle cx="10" cy="5" r="2"/><circle cx="14" cy="5" r="2"/><circle cx="18" cy="9" r="2"/></svg></div><h3>Nail trims</h3><p>Quick, careful nail trims that keep paws comfortable between full grooms.</p></div>
+      <div><div class="ic" style="background:var(--mint);color:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/></svg></div><h3>Senior &amp; special-needs pets</h3><p>Extra patience and gentle handling for elderly and disabled pets, a FURtastic specialty.</p></div>
+      <div><div class="ic" style="background:#fff1cc;color:#b07a00"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11 12 4l9 7v9H3z"/><path d="M9 20v-6h6v6"/></svg></div><h3>Boarding</h3><p>A familiar, caring place for your pet to stay while you're away. Call to check availability.</p></div>
+      <div><div class="ic" style="background:#ffe1d8;color:var(--coral)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2l3 6 6 .9-4.5 4.3 1 6.3L12 16.6 6.5 19.5l1-6.3L3 8.9 9 8z"/></svg></div><h3>Obedience training</h3><p>Help with good manners at home. Ask about options when you call.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gentle" id="gentle">
+  <div class="wrap">
+    <div class="bigstat"><b>30+</b><span>years of hands-on grooming experience, in a family-run salon</span></div>
+    <div>
+      <span class="eyebrow">Why local pet parents choose us</span>
+      <h2>Gentle care for every age and stage</h2>
+      <ul class="checks">
+        <li>Family-run and local to Elizabeth, so you get the same caring faces every visit</li>
+        <li>Patient, low-stress handling for seniors and pets with special needs</li>
+        <li>All-natural shampoos that are kind to sensitive skin</li>
+        <li>Fair, small-town prices. Neighbors call them some of the best around.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="intro"><span class="eyebrow">Happy tails</span><h2>Loved by Elizabeth pet parents</h2></div>
+    <div class="rev">
+      <div><b>4.7</b><div class="stars" aria-label="4.7 out of 5 stars">★★★★★</div><p>Average from 88 Google reviews</p></div>
+      <div><b>"Great work"</b><p>Neighbors on Nextdoor praise the grooming results and the prices.</p></div>
+      <div><b>Since 2009</b><p>Locally owned FURtastic Friends, LLC, serving Elizabeth pets for years</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Hours &amp; location</span>
+      <h2>Come see us in Elizabeth</h2>
+      <dl>
+        <dt>Address</dt><dd>796 E Kiowa Ave (Post Office Shopping Center)<br>Elizabeth, CO 80107</dd>
+        <dt>Phone</dt><dd><a href="tel:+13036606077">(303) 660-6077</a></dd>
+      </dl>
+      <table aria-label="Business hours">
+        <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+        <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+        <tr><td>Tuesday</td><td>10 AM – 2 PM</td></tr>
+        <tr><td>Wednesday</td><td>10 AM – 2 PM</td></tr>
+        <tr><td>Thursday</td><td>10 AM – 2 PM</td></tr>
+        <tr><td>Friday</td><td>10 AM – 2 PM</td></tr>
+        <tr><td>Saturday</td><td>10 AM – 2 PM</td></tr>
+      </table>
+      <p style="color:var(--muted);font-size:.9rem">Grooming is by appointment. Please call to book.</p>
+    </div>
+    <div class="map"><iframe title="Map to FURtastic Friends Pet Salon" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=796%20E%20Kiowa%20Ave%2C%20Elizabeth%2C%20CO%2080107&amp;output=embed"></iframe></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Book a groom</span>
+      <h2>Let's get your pet on the schedule</h2>
+      <p style="color:var(--muted)">Calling is the fastest way to book. You can also send a request with a few details about your pet, and we'll call you back.</p>
+      <p><a class="btn btn-teal" href="tel:+13036606077">Call (303) 660-6077</a></p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;">
+      <div class="row2"><label>Your name<input name="name" autocomplete="name" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label></div>
+      <div class="row2"><label>Pet's name &amp; breed<input name="pet"></label><label>Service<select name="service"><option>Full groom</option><option>Bath &amp; brush</option><option>Nail trim</option><option>Boarding</option><option>Training</option></select></label></div>
+      <label>Anything we should know? (age, health, temperament)<textarea name="notes" rows="4"></textarea></label>
+      <button class="btn btn-sun" type="submit" style="justify-self:start;cursor:pointer">Send request</button>
+      <p class="ok" hidden style="margin:0;color:var(--teal)">Thanks! (Demo form. On the live site this would go straight to the salon.)</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="font-family:Fredoka,sans-serif;font-size:1.35rem;color:#fff">FURtastic Friends Pet Salon</strong><br>796 E Kiowa Ave, Elizabeth, CO 80107 · Tue–Sat 10–2</div>
+    <div><a href="tel:+13036606077">(303) 660-6077</a></div>
+  </div>
+  <p class="disclaimer">Concept preview prepared for FURtastic Friends Pet Salon by Buildwell Partners. Not the business's official website.</p>
+</footer>
+<a class="btn btn-sun mobile-call" href="tel:+13036606077">Call (303) 660-6077</a>
+</body>
+</html>
