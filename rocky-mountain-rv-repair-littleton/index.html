@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Rocky Mountain RV Repair | RV, Boat &amp; Trailer Repair in Littleton, CO</title>
+<meta name="description" content="Owner-operated RV, boat and utility trailer repair shop in Littleton, CO. Brakes, axles and welding, AC, plumbing, sensors, and hail damage and insurance repairs. Call (720) 588-2229.">
+<style>
+@font-face{font-family:"Barlow Condensed";font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Barlow";font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format("woff2")}
+:root{--pine:#16352e;--pine-2:#1f4a40;--amber:#e8a33d;--amber-d:#b97618;--sand:#f5efe4;--ink:#1d2421;--muted:#5b6661;--line:#ddd5c6;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Barlow,system-ui,sans-serif;color:var(--ink);background:var(--sand);line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;letter-spacing:.01em}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.85em 1.4em;border-radius:6px;font-weight:600;text-decoration:none;font-size:1rem;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-amber{background:var(--amber);color:#1b1407}
+.btn-amber:hover{background:#f0b456}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn svg{width:18px;height:18px}
+/* nav */
+header.top{position:sticky;top:0;z-index:20;background:rgba(22,53,46,.97);color:#fff;backdrop-filter:blur(6px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Barlow Condensed";font-weight:700;font-size:1.35rem;letter-spacing:.03em;text-transform:uppercase}
+.brand svg{width:34px;height:34px;flex:none}
+.nav ul{display:flex;list-style:none;gap:22px;font-weight:600;font-size:.95rem}
+.nav ul a{text-decoration:none;opacity:.88}
+.nav ul a:hover{opacity:1;color:var(--amber)}
+.nav .btn{padding:.55em 1em;font-size:.95rem}
+@media(max-width:860px){.nav ul{display:none}}
+@media(max-width:420px){.brand span{font-size:1.1rem}.nav .btn{padding:.5em .8em}}
+/* hero */
+.hero{position:relative;color:#fff;background:linear-gradient(180deg,#123029 0%,#1f4a40 60%,#2b5a4c 100%);overflow:hidden}
+.hero .mtn{position:absolute;inset:auto 0 0 0;width:100%;height:auto;display:block}
+.hero-in{position:relative;padding:84px 0 190px;max-width:760px}
+.eyebrow{display:inline-block;font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;color:var(--amber);margin-bottom:14px}
+.hero h1{font-size:clamp(2.7rem,7vw,4.8rem);text-transform:uppercase}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p.lead{font-size:1.2rem;margin:18px 0 28px;max-width:600px;color:#e4ece8}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin-top:36px}
+.stat b{display:block;font-family:"Barlow Condensed";font-size:2rem;color:#fff;line-height:1}
+.stat span{font-size:.88rem;color:#c8d6d0}
+.stars{color:var(--amber);letter-spacing:2px}
+/* sections */
+section{padding:80px 0}
+.sec-head{max-width:680px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(2rem,4.5vw,3rem);text-transform:uppercase;color:var(--pine)}
+.sec-head p{color:var(--muted);margin-top:10px;font-size:1.08rem}
+.kicker{font-weight:600;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;color:var(--amber-d);display:block;margin-bottom:8px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;position:relative}
+.card .ic{width:48px;height:48px;border-radius:10px;background:var(--pine);display:grid;place-items:center;margin-bottom:16px}
+.card .ic svg{width:26px;height:26px;stroke:var(--amber);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.45rem;text-transform:uppercase;color:var(--pine);margin-bottom:6px}
+.card p{color:var(--muted);font-size:.98rem}
+.vehicles{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.chip{background:var(--pine);color:#fff;border-radius:999px;padding:.5em 1.1em;font-weight:600;font-size:.95rem;display:inline-flex;align-items:center;gap:.5em}
+.chip i{width:8px;height:8px;border-radius:50%;background:var(--amber);display:inline-block}
+/* hail band */
+.band{background:var(--pine);color:#fff}
+.band .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center}
+.band h2{font-size:clamp(2rem,4.5vw,3rem);text-transform:uppercase}
+.band h2 em{color:var(--amber);font-style:normal}
+.band p{color:#d4e0db;margin:14px 0 24px}
+.steps{list-style:none;counter-reset:s;display:grid;gap:14px}
+.steps li{counter-increment:s;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:16px 18px 16px 64px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--amber);color:#1b1407;font-family:"Barlow Condensed";font-weight:700;font-size:1.2rem;display:grid;place-items:center}
+.steps b{display:block;font-size:1.05rem}
+.steps span{color:#c8d6d0;font-size:.95rem}
+@media(max-width:820px){.band .wrap{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about p{margin-bottom:14px;color:#38423e}
+.badge-art{background:linear-gradient(160deg,#fff,#efe6d5);border:1px solid var(--line);border-radius:14px;padding:30px;display:grid;place-items:center}
+.badge-art svg{width:100%;max-width:380px;height:auto}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+/* praise */
+.praise{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rating-big{display:flex;align-items:center;gap:18px;margin-bottom:30px;flex-wrap:wrap}
+.rating-big b{font-family:"Barlow Condensed";font-size:4rem;color:var(--pine);line-height:1}
+.rating-big .stars{font-size:1.6rem}
+.rating-big small{display:block;color:var(--muted)}
+.praise .card{background:var(--sand)}
+.praise .card h3{font-size:1.3rem}
+.note{font-size:.88rem;color:var(--muted);margin-top:18px}
+/* visit */
+.visit{display:grid;grid-template-columns:1fr 1.2fr;gap:30px;align-items:stretch}
+.info{background:#fff;border:1px solid var(--line);border-radius:10px;padding:28px}
+.info h3{font-size:1.5rem;text-transform:uppercase;color:var(--pine);margin-bottom:14px}
+.info dl{display:grid;gap:14px}
+.info dt{font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.12em;color:var(--amber-d)}
+.info dd a{text-decoration:none;font-weight:600;color:var(--pine)}
+table.hours{border-collapse:collapse;width:100%;font-size:.98rem}
+table.hours td{padding:5px 0;border-bottom:1px dashed var(--line)}
+table.hours td:last-child{text-align:right;font-weight:600}
+.map{border-radius:10px;overflow:hidden;border:1px solid var(--line);min-height:360px;background:#e9e2d4}
+.map iframe{width:100%;height:100%;min-height:360px;border:0;display:block}
+@media(max-width:820px){.visit{grid-template-columns:1fr}}
+/* contact */
+.contact{background:linear-gradient(180deg,var(--pine) 0%,#10271f 100%);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.contact h2{font-size:clamp(2rem,4.5vw,3rem);text-transform:uppercase}
+.contact p{color:#d0ddd8;margin:12px 0 22px}
+.big-phone{font-family:"Barlow Condensed";font-size:2.6rem;color:var(--amber);text-decoration:none;font-weight:700;display:inline-block;margin-bottom:8px}
+form{background:#fff;color:var(--ink);border-radius:12px;padding:26px;display:grid;gap:14px}
+label{font-weight:600;font-size:.9rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:1rem;padding:.7em .8em;border:1px solid #c9c1b2;border-radius:6px;background:#fdfbf7;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(232,163,61,.45);border-color:var(--amber-d)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{justify-content:center;border:0;cursor:pointer}
+@media(max-width:820px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+footer{background:#0c1f19;color:#9fb3ab;font-size:.88rem;padding:26px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.mobile-call{display:none}
+@media(max-width:640px){.mobile-call{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:30;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.3)}footer{padding-bottom:90px}}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"AutoRepair","name":"Rocky Mountain RV Repair","telephone":"+1-720-588-2229","address":{"@type":"PostalAddress","streetAddress":"7623 Lavaun Dr","addressLocality":"Littleton","addressRegion":"CO","postalCode":"80125","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"17:00"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"68"},"description":"Owner-operated RV, boat and utility trailer repair shop in Littleton, Colorado, including hail damage and insurance repairs."}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Rocky Mountain RV Repair home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="8" fill="#e8a33d"/><path d="M5 30 L15 14 L21 23 L25 18 L35 30 Z" fill="#16352e"/><path d="M15 14 L18 19 L13 19 Z" fill="#fff"/></svg>
+      <span>Rocky Mountain RV Repair</span>
+    </a>
+    <ul>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#hail">Hail &amp; Insurance</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Hours &amp; Location</a></li>
+    </ul>
+    <a class="btn btn-amber" href="tel:+17205882229">Call Now</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div class="hero-in">
+      <span class="eyebrow">Littleton, Colorado · RVs · Boats · Trailers</span>
+      <h1>Honest RV repair, <em>done right</em> in Littleton.</h1>
+      <p class="lead">An owner-operated shop for RVs, boats and utility trailers. We handle brakes, axles, welding, AC, plumbing, sensors, and hail damage repairs with insurance claims.</p>
+      <div class="cta-row">
+        <a class="btn btn-amber" href="tel:+17205882229"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>Call (720) 588-2229</a>
+        <a class="btn btn-ghost" href="#contact">Get a Repair Quote</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>4.8 <span class="stars" aria-hidden="true">★</span></b><span>Google rating</span></div>
+        <div class="stat"><b>68</b><span>Google reviews</span></div>
+        <div class="stat"><b>Mon–Fri</b><span>9 am – 5 pm</span></div>
+      </div>
+    </div>
+  </div>
+  <svg class="mtn" viewBox="0 0 1440 200" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 200 L0 120 L120 60 L230 130 L360 30 L470 110 L560 70 L700 150 L820 40 L960 120 L1060 80 L1200 140 L1320 60 L1440 110 L1440 200 Z" fill="#2f6455" opacity=".55"/>
+    <path d="M360 30 L395 58 L372 56 L350 70 L338 52 Z M820 40 L850 66 L828 62 L806 76 L798 58 Z" fill="#f5efe4" opacity=".7"/>
+    <path d="M0 200 L0 160 L160 110 L300 165 L460 120 L620 170 L780 125 L940 168 L1100 130 L1260 172 L1440 140 L1440 200 Z" fill="#f5efe4"/>
+  </svg>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">What we fix</span>
+      <h2>RV, boat &amp; trailer repair services</h2>
+      <p>Bring us the problem, and we'll tell you straight what it needs. Call ahead to describe the issue and set up a time.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v4M12 17v4M3 12h4M17 12h4"/></svg></div><h3>Brakes &amp; Bearings</h3><p>Brake work and wheel service on RVs and towables, so you stop safely on Colorado grades.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M2 14h20M5 14v4M19 14v4M8 10l2-4h4l2 4"/><circle cx="12" cy="18" r="2"/></svg></div><h3>Axles &amp; Welding</h3><p>Axle repair and replacement, plus welding for frames, hitches and trailer structures.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2v20M4.9 4.9l14.2 14.2M2 12h20M4.9 19.1L19.1 4.9"/></svg></div><h3>Air Conditioning</h3><p>Diagnosis and repair of rooftop and coach AC units before your next summer trip.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 2.7s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11z"/></svg></div><h3>Plumbing &amp; Sensors</h3><p>Leaks, toilets, water lines and tank sensors tracked down and fixed.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M20 16.6A5 5 0 0 0 18 7h-1.3A8 8 0 1 0 4 15.3"/><path d="M8 19l1 2M12 18l1 2M16 19l1 2"/></svg></div><h3>Hail Damage</h3><p>Hail and storm damage repairs on RVs, campers, boats and trailers.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg></div><h3>Insurance Claims</h3><p>We work with your insurance claim on covered damage repairs.</p></div>
+    </div>
+    <div class="vehicles" aria-label="Vehicles we service">
+      <span class="chip"><i></i>Motorhomes &amp; RVs</span>
+      <span class="chip"><i></i>Travel trailers &amp; campers</span>
+      <span class="chip"><i></i>Boats</span>
+      <span class="chip"><i></i>Utility trailers</span>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="hail">
+  <div class="wrap">
+    <div>
+      <span class="kicker" style="color:var(--amber)">Front Range hail season</span>
+      <h2>Hail hit your rig? <em>We handle the repair and the claim.</em></h2>
+      <p>Colorado storms are hard on RV roofs, siding and boat covers. We repair hail and storm damage and work through insurance claims, so you can get back on the road.</p>
+      <a class="btn btn-amber" href="tel:+17205882229">Call about hail damage</a>
+    </div>
+    <ol class="steps">
+      <li><b>Call the shop</b><span>Tell us what happened and what you're driving or towing.</span></li>
+      <li><b>Bring it in</b><span>We look over the damage and explain what it needs.</span></li>
+      <li><b>Work with your insurer</b><span>We help on the claim side for covered repairs.</span></li>
+      <li><b>Back on the road</b><span>Repairs done, and you head back to camping season.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <span class="kicker">About the shop</span>
+      <div class="sec-head" style="margin-bottom:18px"><h2>Owner-operated, right here in Littleton</h2></div>
+      <p>Rocky Mountain RV Repair is a small, owner-run shop on Lavaun Drive in southwest Littleton, near Chatfield and Roxborough. Donnie, the owner, is the person you'll talk to on the phone and see in the shop.</p>
+      <p>We work on RVs, boats and utility trailers, from routine fixes to hail damage. Customers keep coming back because we're honest about what a repair needs, our prices are fair, and we try to fit urgent jobs in when we can.</p>
+      <a class="btn btn-amber" href="#contact" style="margin-top:8px">Ask about your repair</a>
+    </div>
+    <div class="badge-art" aria-hidden="true">
+      <svg viewBox="0 0 380 260">
+        <rect x="0" y="0" width="380" height="260" rx="12" fill="none"/>
+        <path d="M0 210 L80 120 L130 170 L190 90 L260 175 L300 140 L380 210 Z" fill="#1f4a40" opacity=".18"/>
+        <g transform="translate(40 92)">
+          <rect x="0" y="20" width="250" height="100" rx="14" fill="#16352e"/>
+          <rect x="250" y="50" width="60" height="70" rx="10" fill="#16352e"/>
+          <rect x="262" y="60" width="38" height="26" rx="4" fill="#cfe0d9"/>
+          <rect x="20" y="40" width="54" height="34" rx="4" fill="#cfe0d9"/>
+          <rect x="88" y="40" width="54" height="34" rx="4" fill="#cfe0d9"/>
+          <rect x="160" y="40" width="34" height="62" rx="4" fill="#2f6455"/>
+          <rect x="0" y="84" width="310" height="10" fill="#e8a33d"/>
+          <rect x="18" y="8" width="70" height="14" rx="3" fill="#2f6455"/>
+          <circle cx="60" cy="124" r="22" fill="#0c1f19"/><circle cx="60" cy="124" r="9" fill="#e8a33d"/>
+          <circle cx="250" cy="124" r="22" fill="#0c1f19"/><circle cx="250" cy="124" r="9" fill="#e8a33d"/>
+        </g>
+        <rect x="0" y="236" width="380" height="4" rx="2" fill="#16352e" opacity=".3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="praise" id="reviews">
+  <div class="wrap">
+    <div class="rating-big">
+      <b>4.8</b>
+      <div><span class="stars" aria-label="4.8 out of 5 stars">★★★★★</span><small>68 reviews on Google</small></div>
+    </div>
+    <div class="sec-head"><span class="kicker">What customers say</span><h2>Why RV owners come back</h2></div>
+    <div class="grid">
+      <div class="card"><h3>Straight answers</h3><p>Reviewers repeatedly mention the owner's honesty about what a repair actually needs.</p></div>
+      <div class="card"><h3>Fair pricing</h3><p>Customers call out fair, reasonable pricing on everything from leaks to trailer brakes.</p></div>
+      <div class="card"><h3>Squeezed in fast</h3><p>Several reviews describe same-day help when a trip was on the line.</p></div>
+    </div>
+    <p class="note">Summary of themes from public Google reviews. <a href="https://business.google.com/v/rocky-mountain-rv-repair/014579058245145680685/59ba/_/rev/" rel="noopener">Read the reviews on Google</a>.</p>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head"><span class="kicker">Hours &amp; location</span><h2>Find the shop</h2><p>In southwest Littleton near Chatfield and Roxborough. Call ahead before you bring your rig in.</p></div>
+    <div class="visit">
+      <div class="info">
+        <h3>Rocky Mountain RV Repair</h3>
+        <dl>
+          <div><dt>Address</dt><dd>7623 Lavaun Dr<br>Littleton, CO 80125</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+17205882229">(720) 588-2229</a></dd></div>
+          <div><dt>Hours</dt><dd>
+            <table class="hours">
+              <tr><td>Monday – Friday</td><td>9:00 am – 5:00 pm</td></tr>
+              <tr><td>Saturday</td><td>Closed</td></tr>
+              <tr><td>Sunday</td><td>Closed</td></tr>
+            </table></dd></div>
+        </dl>
+      </div>
+      <div class="map"><iframe title="Map to Rocky Mountain RV Repair" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=7623%20Lavaun%20Dr%2C%20Littleton%2C%20CO%2080125&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="kicker" style="color:var(--amber)">Get a quote</span>
+      <h2>Tell us what's wrong. We'll tell you straight.</h2>
+      <p>The quickest way to reach us is by phone during shop hours. You can also send the details below and we'll call you back.</p>
+      <a class="big-phone" href="tel:+17205882229">(720) 588-2229</a>
+      <p style="margin:0">Mon–Fri, 9 am – 5 pm · 7623 Lavaun Dr, Littleton</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! This is a preview form.';">
+      <div class="row2">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <label>What needs work?
+        <select name="type"><option>Motorhome / RV</option><option>Travel trailer / camper</option><option>Boat</option><option>Utility trailer</option></select>
+      </label>
+      <label>Describe the problem<textarea name="msg" rows="4" placeholder="e.g. hail damage on the roof, brakes grabbing, AC not cooling…"></textarea></label>
+      <button class="btn btn-amber" type="submit">Request a Call Back</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<a class="btn btn-amber mobile-call" href="tel:+17205882229">Call (720) 588-2229</a>
+<footer>
+  <div class="wrap">
+    <span>© Rocky Mountain RV Repair · 7623 Lavaun Dr, Littleton, CO 80125</span>
+    <span>Concept preview prepared for Rocky Mountain RV Repair by Buildwell Partners. Not the business's official website.</span>
+  </div>
+</footer>
+</body>
+</html>

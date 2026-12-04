@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Olive Branch Grill | Family-Owned Mediterranean Restaurant in Centennial, CO</title>
+<meta name="description" content="Husband-and-wife-owned Greek and Mediterranean restaurant on S Parker Rd in Centennial. Souvlaki, gyros, lamb chops, spicy mussels and a dip sampler, plus catering. Call (303) 502-3444.">
+<style>
+@font-face{font-family:"Fraunces";font-weight:500;font-display:swap;src:url(fonts/fraunces-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:600;font-display:swap;src:url(fonts/fraunces-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Fraunces";font-weight:400;font-style:italic;font-display:swap;src:url(fonts/fraunces-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:400;font-display:swap;src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:600;font-display:swap;src:url(fonts/work-sans-latin-600-normal.woff2) format("woff2")}
+:root{--olive:#4f5d2f;--olive-d:#323c1c;--aegean:#1d4e89;--terra:#c0623b;--linen:#f7f2e7;--paper:#fffdf7;--ink:#26261f;--muted:#666553;--line:#e3dbc7}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,sans-serif;background:var(--linen);color:var(--ink);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.1}
+em.serif{font-family:Fraunces,Georgia,serif;font-style:italic;font-weight:400}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.btn{display:inline-flex;align-items:center;gap:.5em;padding:.85em 1.4em;border-radius:4px;font-weight:600;text-decoration:none;border:2px solid transparent;letter-spacing:.02em;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-terra{background:var(--terra);color:#fff}
+.btn-terra:hover{background:#a95230}
+.btn-outline{border-color:var(--olive-d);color:var(--olive-d)}
+.btn-outline:hover{background:rgba(79,93,47,.08)}
+header.top{position:sticky;top:0;z-index:20;background:rgba(255,253,247,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--olive-d)}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:Fraunces,serif;font-size:1.4rem;font-weight:600}
+.nav ul{display:flex;list-style:none;gap:26px;font-size:.95rem;font-weight:600}
+.nav ul a{text-decoration:none;color:var(--olive-d)}
+.nav ul a:hover{color:var(--terra)}
+.nav .btn{padding:.55em 1.05em;font-size:.93rem}
+@media(max-width:880px){.nav ul{display:none}}
+.nav .btn{white-space:nowrap}
+@media(max-width:480px){.brand b{font-size:1.1rem;white-space:nowrap}.brand svg{width:32px;height:32px}.nav .btn{padding:.5em .8em;font-size:.85rem}}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 80% 20%,#fff9ea 0%,var(--linen) 55%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr 1fr;gap:40px;align-items:center;padding-top:80px;padding-bottom:90px}
+.hero .over{color:var(--terra);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.8rem}
+.hero h1{font-size:clamp(2.6rem,6.2vw,4.4rem);color:var(--olive-d);margin:14px 0 18px}
+.hero h1 em{font-family:Fraunces,serif;font-style:italic;font-weight:400;color:var(--aegean)}
+.hero p{font-size:1.18rem;color:#4a4a3c;max-width:560px;margin-bottom:28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:34px;color:var(--muted);font-size:.95rem}
+.meta b{display:block;font-family:Fraunces,serif;font-size:1.8rem;color:var(--olive-d);line-height:1.1}
+.plate{width:100%;max-width:440px;justify-self:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;padding-top:48px}.plate{max-width:280px;order:-1}}
+.strip{background:var(--aegean);color:#fff;padding:14px 0;font-weight:600;text-align:center;font-size:.98rem}
+.strip span{opacity:.6;margin:0 12px}
+section{padding:84px 0}
+.head{max-width:660px;margin-bottom:42px}
+.head .k{color:var(--terra);font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:.78rem;display:block;margin-bottom:8px}
+.head h2{font-size:clamp(2rem,4.6vw,3rem);color:var(--olive-d)}
+.head p{color:var(--muted);margin-top:10px;font-size:1.06rem}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.menu-col{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px}
+.menu-col h3{font-size:1.5rem;color:var(--aegean);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.menu-col h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.dish{padding:12px 0;border-bottom:1px dashed var(--line)}
+.dish:last-child{border-bottom:0}
+.dish b{font-family:Fraunces,serif;font-weight:500;font-size:1.15rem;color:var(--olive-d);display:block}
+.dish span{color:var(--muted);font-size:.95rem}
+.menu-note{margin-top:20px;color:var(--muted);font-size:.93rem}
+.weekly{background:var(--olive-d);color:#fff}
+.weekly .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.weekly h2{font-size:clamp(2rem,4.6vw,3rem)}
+.weekly h2 em{font-family:Fraunces,serif;font-style:italic;font-weight:400;color:#e9c98a}
+.weekly p{color:#d9dcc6;margin:16px 0 24px}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.feat div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:6px;padding:20px}
+.feat b{font-family:Fraunces,serif;font-size:1.2rem;color:#e9c98a;display:block}
+.feat span{color:#cfd3bb;font-size:.93rem}
+@media(max-width:860px){.weekly .wrap{grid-template-columns:1fr}.feat{grid-template-columns:1fr}}
+.reviews{display:grid;grid-template-columns:auto 1fr;gap:40px;align-items:center}
+.score{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px 34px;text-align:center}
+.score b{font-family:Fraunces,serif;font-size:4rem;color:var(--olive-d);line-height:1;display:block}
+.score .st{color:var(--terra);font-size:1.4rem;letter-spacing:3px}
+.score small{display:block;color:var(--muted);margin-top:6px}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.themes div{border-left:3px solid var(--terra);padding:6px 0 6px 16px}
+.themes b{font-family:Fraunces,serif;font-size:1.18rem;color:var(--olive-d);display:block}
+.themes span{color:var(--muted);font-size:.95rem}
+@media(max-width:760px){.reviews{grid-template-columns:1fr}}
+.note{color:var(--muted);font-size:.88rem;margin-top:22px}
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:28px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px}
+.card h3{font-size:1.5rem;color:var(--olive-d);margin-bottom:14px}
+.card dl{display:grid;gap:14px}
+.card dt{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--terra)}
+.card dd a{color:var(--aegean);font-weight:600;text-decoration:none}
+table.hours{width:100%;border-collapse:collapse;font-size:.97rem}
+table.hours td{padding:5px 0;border-bottom:1px dashed var(--line)}
+table.hours td:last-child{text-align:right;font-weight:600}
+.map{border-radius:6px;overflow:hidden;border:1px solid var(--line);min-height:400px;background:#ebe3d0}
+.map iframe{width:100%;height:100%;min-height:400px;border:0;display:block}
+@media(max-width:860px){.visit{grid-template-columns:1fr}}
+.contact{background:var(--paper);border-top:1px solid var(--line)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:46px}
+.contact h2{font-size:clamp(2rem,4.6vw,2.9rem);color:var(--olive-d)}
+.contact p{color:var(--muted);margin:12px 0 18px}
+.phone{font-family:Fraunces,serif;font-size:2.4rem;color:var(--terra);text-decoration:none;font-weight:600}
+form{background:var(--linen);border:1px solid var(--line);border-radius:6px;padding:26px;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:600;font-size:.92rem}
+input,select,textarea{font:inherit;font-size:1rem;padding:.7em .85em;border:1px solid #d3c9b2;border-radius:4px;background:#fff;width:100%}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(29,78,137,.25);border-color:var(--aegean)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form .btn{justify-content:center;border:0;cursor:pointer}
+@media(max-width:860px){.contact .wrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
+footer{background:var(--olive-d);color:#c7ccb3;font-size:.88rem;padding:24px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+:focus-visible{outline:3px solid var(--terra);outline-offset:2px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Olive Branch Grill","servesCuisine":["Mediterranean","Greek"],"telephone":"+1-303-502-3444","acceptsReservations":"True","address":{"@type":"PostalAddress","streetAddress":"6583 S Parker Rd Ste 100","addressLocality":"Centennial","addressRegion":"CO","postalCode":"80016","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"11:00","closes":"21:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"14:00","closes":"21:00"}],"description":"Husband-and-wife-owned Greek and Mediterranean restaurant with Italian influences in Centennial, Colorado."}
+</script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap nav">
+    <a class="brand" href="#top" aria-label="Olive Branch Grill home">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#4f5d2f"/><path d="M10 30 C16 24 22 18 31 10" stroke="#f7f2e7" stroke-width="1.8" fill="none" stroke-linecap="round"/><ellipse cx="16" cy="21" rx="4.5" ry="2" transform="rotate(-50 16 21)" fill="#c9d19a"/><ellipse cx="22" cy="20" rx="4.5" ry="2" transform="rotate(40 22 20)" fill="#c9d19a"/><ellipse cx="24" cy="14" rx="4.5" ry="2" transform="rotate(-55 24 14)" fill="#c9d19a"/><circle cx="19" cy="25" r="2.6" fill="#1d4e89"/></svg>
+      <b>Olive Branch Grill</b>
+    </a>
+    <ul>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#catering">Catering</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#visit">Hours &amp; Location</a></li>
+    </ul>
+    <a class="btn btn-terra" href="tel:+13035023444">Reserve a Table</a>
+  </div>
+</header>
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="over">Greek &amp; Mediterranean · Centennial, CO</span>
+      <h1>A family table, <em>Mediterranean style.</em></h1>
+      <p>Husband-and-wife owned, with a menu that changes every week around seasonal ingredients. Come for souvlaki, gyros, lamb chops, spicy mussels and a dip sampler made for sharing.</p>
+      <div class="cta">
+        <a class="btn btn-terra" href="tel:+13035023444">Call to Reserve · (303) 502-3444</a>
+        <a class="btn btn-outline" href="#catering">Catering Inquiry</a>
+      </div>
+      <div class="meta">
+        <div><b>4.8 ★</b>about 300 ratings on Restaurantji</div>
+        <div><b>4.5 ★</b>150+ reviews on Yelp</div>
+      </div>
+    </div>
+    <svg class="plate" viewBox="0 0 400 400" aria-hidden="true">
+      <circle cx="200" cy="200" r="190" fill="#1d4e89"/>
+      <circle cx="200" cy="200" r="190" fill="none" stroke="#fffdf7" stroke-width="2" stroke-dasharray="2 10" transform="rotate(5 200 200)"/>
+      <circle cx="200" cy="200" r="160" fill="#fffdf7"/>
+      <circle cx="200" cy="200" r="150" fill="none" stroke="#1d4e89" stroke-width="1.5" stroke-dasharray="14 6"/>
+      <g fill="none" stroke="#4f5d2f" stroke-width="3" stroke-linecap="round"><path d="M110 270 C160 220 230 170 300 120"/></g>
+      <g fill="#8a9a52">
+        <ellipse cx="150" cy="235" rx="22" ry="8" transform="rotate(-60 150 235)"/>
+        <ellipse cx="175" cy="225" rx="22" ry="8" transform="rotate(30 175 225)"/>
+        <ellipse cx="205" cy="190" rx="22" ry="8" transform="rotate(-62 205 190)"/>
+        <ellipse cx="232" cy="180" rx="22" ry="8" transform="rotate(28 232 180)"/>
+        <ellipse cx="260" cy="148" rx="22" ry="8" transform="rotate(-60 260 148)"/>
+        <ellipse cx="285" cy="138" rx="20" ry="7" transform="rotate(30 285 138)"/>
+      </g>
+      <g><ellipse cx="160" cy="262" rx="12" ry="15" fill="#323c1c"/><ellipse cx="196" cy="218" rx="11" ry="14" fill="#4f5d2f"/><ellipse cx="248" cy="172" rx="11" ry="14" fill="#323c1c"/><circle cx="157" cy="256" r="3" fill="#fff" opacity=".35"/><circle cx="193" cy="212" r="3" fill="#fff" opacity=".35"/></g>
+    </svg>
+  </div>
+</section>
+<div class="strip">Menu changes weekly <span>•</span> Reservations recommended <span>•</span> Catering for large events</div>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="head">
+      <span class="k">From the kitchen</span>
+      <h2>Guest favorites</h2>
+      <p>Greek and Mediterranean cooking with Italian touches, plus vegan options. The menu changes weekly, so call to hear what's on this week.</p>
+    </div>
+    <div class="menu">
+      <div class="menu-col">
+        <h3>To Share</h3>
+        <div class="dish"><b>Dip Sampler</b><span>A spread of house dips to start the table</span></div>
+        <div class="dish"><b>Spicy Mussels</b><span>A regular favorite with guests</span></div>
+      </div>
+      <div class="menu-col">
+        <h3>From the Grill</h3>
+        <div class="dish"><b>Grilled Souvlaki Mix</b><span>Skewered and grilled, a top recommendation</span></div>
+        <div class="dish"><b>Lamb Chops</b><span>Guests call them delicious</span></div>
+        <div class="dish"><b>Gyro</b><span>Tender, flavorful beef and lamb</span></div>
+      </div>
+      <div class="menu-col">
+        <h3>Plates &amp; Wraps</h3>
+        <div class="dish"><b>Mediterranean Pasta with Grilled Shrimp</b><span>Where the Italian side of the kitchen shows</span></div>
+        <div class="dish"><b>Chicken Shawarma Wrap</b><span>A grilled chicken favorite</span></div>
+      </div>
+    </div>
+    <p class="menu-note">Dishes rotate with the weekly menu. Ask about vegan options when you call.</p>
+  </div>
+</section>
+
+<section class="weekly" id="catering">
+  <div class="wrap">
+    <div>
+      <h2>Feeding a crowd? <em>Let us cater it.</em></h2>
+      <p>Olive Branch Grill caters large events with the same Mediterranean cooking guests come back for.</p>
+      <a class="btn btn-terra" href="#contact">Start a Catering Inquiry</a>
+    </div>
+    <div class="feat">
+      <div><b>Weekly menu</b><span>Built around what's in season</span></div>
+      <div><b>Family owned</b><span>Run by a husband-and-wife team</span></div>
+      <div><b>Vegan options</b><span>Plant-based plates on the menu</span></div>
+      <div><b>Reserve ahead</b><span>Weekend nights fill up</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <div class="head"><span class="k">What guests say</span><h2>A neighborhood gem in Centennial</h2></div>
+    <div class="reviews">
+      <div class="score"><b>4.8</b><span class="st" aria-label="about 5 stars">★★★★★</span><small>about 300 ratings on Restaurantji</small></div>
+      <div class="themes">
+        <div><b>Flavorful lamb</b><span>Reviewers rave about the gyro meat and the lamb chops.</span></div>
+        <div><b>Generous plates</b><span>Diners call the food generous and satisfying.</span></div>
+        <div><b>Warm service</b><span>Guests mention meeting the owners and the friendly service.</span></div>
+        <div><b>Book weekends</b><span>Regulars recommend calling ahead for weekend nights.</span></div>
+      </div>
+    </div>
+    <p class="note">Summary of themes from public reviews on Yelp, Restaurantji and other listings.</p>
+  </div>
+</section>
+
+<section id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><span class="k">Hours &amp; location</span><h2>Visit us on Parker Road</h2></div>
+    <div class="visit">
+      <div class="card">
+        <h3>Olive Branch Grill</h3>
+        <dl>
+          <div><dt>Address</dt><dd>6583 S Parker Rd, Suite 100<br>Centennial, CO 80016</dd></div>
+          <div><dt>Reservations</dt><dd><a href="tel:+13035023444">(303) 502-3444</a></dd></div>
+          <div><dt>Hours</dt><dd>
+            <table class="hours">
+              <tr><td>Tuesday – Friday</td><td>11 am – 9 pm</td></tr>
+              <tr><td>Saturday</td><td>2 pm – 9 pm</td></tr>
+              <tr><td>Sunday – Monday</td><td>Closed</td></tr>
+            </table>
+            <small style="color:var(--muted)">Hours may change seasonally, so call to confirm.</small></dd></div>
+        </dl>
+      </div>
+      <div class="map"><iframe title="Map to Olive Branch Grill" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=6583%20S%20Parker%20Rd%20Ste%20100%2C%20Centennial%2C%20CO%2080016&amp;output=embed"></iframe></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <span class="head" style="margin:0"><span class="k">Reservations &amp; catering</span></span>
+      <h2>Save a seat at our table</h2>
+      <p>Call to reserve, especially on weekend nights, or send a catering request and we'll get back to you.</p>
+      <a class="phone" href="tel:+13035023444">(303) 502-3444</a>
+      <p style="margin-top:8px">6583 S Parker Rd, Suite 100 · Centennial</p>
+    </div>
+    <form onsubmit="event.preventDefault();this.querySelector('button').textContent='Thanks! This is a preview form.';">
+      <div class="row2">
+        <label>Name<input name="name" autocomplete="name" required></label>
+        <label>Phone<input name="phone" type="tel" autocomplete="tel" required></label>
+      </div>
+      <div class="row2">
+        <label>Request type<select name="type"><option>Reservation</option><option>Catering</option><option>Question</option></select></label>
+        <label>Guests<input name="guests" type="number" min="1" inputmode="numeric"></label>
+      </div>
+      <label>Date &amp; details<textarea name="msg" rows="4" placeholder="Date, time, and anything we should know"></textarea></label>
+      <button class="btn btn-terra" type="submit">Send Request</button>
+    </form>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap">
+    <span>© Olive Branch Grill · 6583 S Parker Rd Ste 100, Centennial, CO 80016</span>
+    <span>Concept preview prepared for Olive Branch Grill by Buildwell Partners. Not the business's official website.</span>
+  </div>
+</footer>
+</body>
+</html>
