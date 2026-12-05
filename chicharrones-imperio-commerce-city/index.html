@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Chicharrones Imperio | Carnitas &amp; Chicharrones by the Pound, Commerce City</title>
+<meta name="description" content="Chicharrones Imperio in Commerce City, CO: carnitas and Michoacán-style chicharrones by the pound with fresh tortillas. USDA-inspected establishment. 7155 Newport St. Call (303) 537-7195.">
+<style>
+@font-face{font-family:"Alfa Slab One";font-weight:400;font-display:swap;src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:400;font-display:swap;src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:600;font-display:swap;src:url(fonts/work-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Work Sans";font-weight:700;font-display:swap;src:url(fonts/work-sans-latin-700-normal.woff2) format("woff2")}
+:root{--red:#a3201f;--red2:#7d1616;--gold:#f2a93b;--cream:#fff5e4;--paper:#fffaf1;--brown:#2b1810;--muted:#6e5a4c;--line:#efdcc0;--teal:#1f6f6a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.6 "Work Sans",system-ui,sans-serif;color:var(--brown);background:var(--paper)}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
+h1,h2,h3{font-family:"Alfa Slab One",Rockwell,serif;font-weight:400;line-height:1.08}
+h2{font-size:clamp(32px,5vw,50px);color:var(--red);margin-bottom:14px}
+.tag{display:inline-block;font:700 13px/1 "Work Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-bottom:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:17px;padding:15px 24px;border-radius:10px;text-decoration:none;border:3px solid var(--brown);box-shadow:4px 4px 0 var(--brown);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--brown)}
+.btn-g{background:var(--gold);color:var(--brown)}
+.btn-w{background:#fff;color:var(--brown)}
+/* papel picado */
+.picado{height:44px;background:
+ conic-gradient(from 135deg at 50% 100%,var(--gold) 0 90deg,transparent 90deg) 0 0/40px 44px repeat-x;position:relative}
+.picado.p2{background:conic-gradient(from 135deg at 50% 100%,var(--teal) 0 90deg,transparent 90deg) 20px 0/40px 30px repeat-x;height:30px;position:absolute;left:0;right:0;top:0;opacity:.9}
+header{background:var(--red);color:#fff;position:sticky;top:0;z-index:20;box-shadow:0 3px 0 var(--red2)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:44px;height:44px;flex:none}
+.logo b{font:400 20px/1 "Alfa Slab One";display:block}
+.logo small{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:#ffd9a3}
+nav{display:flex;gap:24px;font-weight:600;font-size:15px}
+nav a{text-decoration:none;color:#ffe9cc}
+nav a:hover{color:#fff}
+.hcall{background:var(--gold);color:var(--brown);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:8px;white-space:nowrap}
+@media(max-width:840px){nav{display:none}}
+@media(max-width:400px){.logo small{display:none}}
+.hero{background:var(--cream);position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:86px 0 80px}
+.hero h1{font-size:clamp(42px,7vw,80px);color:var(--brown);margin:4px 0 18px}
+.hero h1 span{color:var(--red);display:block}
+.hero p{font-size:19px;color:var(--muted);max-width:540px;margin-bottom:28px}
+.cta{display:flex;flex-wrap:wrap;gap:14px}
+.es{font-style:italic;color:var(--teal);font-weight:600;margin-top:22px}
+.plate{position:relative;justify-self:center;width:100%;max-width:400px;aspect-ratio:1}
+.plate .disc{position:absolute;inset:0;border-radius:50%;background:radial-gradient(circle,#fff 0 56%,var(--teal) 56% 60%,#fff 60% 66%,var(--red) 66% 70%,#fff 70%);border:4px solid var(--brown);box-shadow:10px 10px 0 var(--brown)}
+.plate svg{position:absolute;inset:16%;width:68%;height:68%}
+.sticker{position:absolute;right:-6px;top:6px;width:118px;height:118px;border-radius:50%;background:var(--gold);border:3px solid var(--brown);display:grid;place-items:center;text-align:center;font:400 17px/1.05 "Alfa Slab One";transform:rotate(10deg);color:var(--brown)}
+@media(max-width:840px){.hero .wrap{grid-template-columns:1fr;padding:60px 0 60px}.plate{max-width:300px}.sticker{width:96px;height:96px;font-size:14px}}
+section{padding:84px 0}
+.lead{font-size:18px;color:var(--muted);max-width:660px}
+.menu{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-top:38px}
+.dish{background:#fff;border:3px solid var(--brown);border-radius:16px;padding:26px;box-shadow:6px 6px 0 var(--gold)}
+.dish .ic{width:58px;height:58px;border-radius:14px;background:var(--cream);display:grid;place-items:center;margin-bottom:16px;border:2px solid var(--line)}
+.dish .ic svg{width:38px;height:38px}
+.dish h3{font-size:24px;color:var(--red);margin-bottom:4px}
+.dish em{display:block;color:var(--teal);font-weight:600;margin-bottom:8px}
+.dish p{color:var(--muted)}
+.special{margin-top:34px;background:var(--teal);color:#fff;border-radius:16px;padding:22px 26px;display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;border:3px solid var(--brown)}
+.special b{font:400 24px/1.1 "Alfa Slab One"}
+.special span{color:#d6efec}
+.trust{background:var(--brown);color:#fff;position:relative}
+.trust .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;padding-top:20px}
+.trust h2{color:var(--gold)}
+.trust p{color:#e9d9c8}
+.seal{display:flex;gap:20px;align-items:center;background:rgba(255,255,255,.06);border:2px dashed rgba(242,169,59,.6);border-radius:16px;padding:24px}
+.seal svg{width:86px;height:86px;flex:none}
+.seal b{font:400 22px/1.2 "Alfa Slab One";color:#fff;display:block;margin-bottom:4px}
+.seal span{color:#e9d9c8;font-size:15.5px}
+.pts{display:grid;gap:14px;margin-top:18px}
+.pts div{display:flex;gap:12px;align-items:flex-start;color:#f3e6d7}
+.pts svg{width:22px;height:22px;flex:none;margin-top:3px}
+@media(max-width:840px){.trust .wrap{grid-template-columns:1fr;gap:34px}}
+.visit .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:36px;align-items:stretch}
+.vcard{background:#fff;border:3px solid var(--brown);border-radius:16px;padding:30px;box-shadow:6px 6px 0 var(--red)}
+.vcard h3{font-size:26px;color:var(--red);margin-bottom:12px}
+.vcard .row{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-bottom:1px dashed var(--line)}
+.vcard .row:last-of-type{border:0}
+.vcard .row svg{width:22px;height:22px;flex:none;margin-top:3px}
+.vcard a{font-weight:700}
+.map{background:#eef0ea linear-gradient(90deg,rgba(0,0,0,.05) 1px,transparent 1px) 0 0/40px 40px,linear-gradient(rgba(0,0,0,.05) 1px,transparent 1px) 0 0/40px 40px;width:100%;height:100%;min-height:400px;border:3px solid var(--brown);border-radius:16px}
+@media(max-width:840px){.visit .wrap{grid-template-columns:1fr}}
+.order{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.order h2{color:#fff}
+.order p{color:#ffe1c2;max-width:620px;margin:0 auto 26px}
+.order .cta{justify-content:center}
+.oform{max-width:720px;margin:36px auto 0;background:var(--paper);color:var(--brown);border:3px solid var(--brown);border-radius:16px;padding:28px;text-align:left;display:grid;gap:14px;box-shadow:8px 8px 0 var(--brown)}
+label{font-weight:700;font-size:14px;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:2px solid var(--line);border-radius:10px;background:#fff;width:100%;color:var(--brown)}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(242,169,59,.55);border-color:var(--brown)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.oform button{cursor:pointer;justify-content:center}
+@media(max-width:640px){.r2{grid-template-columns:1fr}}
+footer{background:var(--brown);color:#d8c5b2;padding:40px 0 28px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer a{color:#fff}
+.note{width:100%;font-size:12.5px;color:#a38d7a;border-top:1px solid #4a3125;padding-top:16px;margin-top:10px}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FoodEstablishment","name":"Chicharrones Imperio","legalName":"Chicharrones Imperio LLC","telephone":"+1-303-537-7195","servesCuisine":"Mexican","address":{"@type":"PostalAddress","streetAddress":"7155 Newport St","addressLocality":"Commerce City","addressRegion":"CO","postalCode":"80022","addressCountry":"US"}}
+</script>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="logo" href="#top" aria-label="Chicharrones Imperio home"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="21" fill="#f2a93b" stroke="#2b1810" stroke-width="2"/><path d="M11 27l4-11 7 6 7-6 4 11z" fill="#a3201f" stroke="#2b1810" stroke-width="2" stroke-linejoin="round"/><circle cx="15" cy="15" r="2" fill="#2b1810"/><circle cx="22" cy="12" r="2" fill="#2b1810"/><circle cx="29" cy="15" r="2" fill="#2b1810"/><rect x="11" y="28" width="22" height="4" rx="1" fill="#2b1810"/></svg><span><b>Chicharrones Imperio</b><small>Commerce City · CO</small></span></a>
+  <nav aria-label="Main"><a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a><a href="#order">Order</a></nav>
+  <a class="hcall" href="tel:+13035377195">(303) 537-7195</a>
+ </div>
+</header>
+<main>
+<section class="hero" id="top" style="padding:0">
+ <div class="picado" aria-hidden="true"></div>
+ <div class="wrap">
+  <div>
+   <span class="tag">Carnitas · Chicharrones · Tortillas</span>
+   <h1>Real carnitas. <span>Crispy chicharrones.</span></h1>
+   <p>Michoacán-style chicharrones and tender carnitas sold by the pound, with fresh tortillas to take home — a Commerce City secret worth finding.</p>
+   <div class="cta"><a class="btn btn-g" href="tel:+13035377195"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg>Call Ahead</a><a class="btn btn-w" href="#order">Order for a Party</a></div>
+   <p class="es">¡Carnitas y chicharrones por libra, con tortillas recién hechas!</p>
+  </div>
+  <div class="plate" aria-hidden="true">
+   <div class="disc"></div>
+   <svg viewBox="0 0 200 200"><g stroke="#2b1810" stroke-width="3" stroke-linejoin="round"><path d="M40 120c10-30 40-50 70-46 26 4 44 20 50 40-20 18-60 26-90 20-14-3-24-8-30-14z" fill="#c8742c"/><path d="M58 110c12-14 30-22 48-20M70 124c14-10 34-14 54-10M96 96c16 2 30 10 40 20" fill="none" stroke="#8a4a1c"/><path d="M60 64l18-22 16 14 14-20 16 18 18-12 4 26-30 10-36-2z" fill="#f2c27a"/><path d="M78 50l2 10M108 40l-2 12M128 52l-4 10" stroke="#c8742c"/></g><g fill="#1f6f6a"><circle cx="146" cy="70" r="7"/><circle cx="158" cy="84" r="5"/></g><path d="M144 66l3-6" stroke="#2b1810" stroke-width="2"/></svg>
+   <div class="sticker">Por<br>libra!</div>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <span class="tag">Lo que hacemos</span>
+  <h2>Made for the table at home</h2>
+  <p class="lead">Pick your meat by the pound, grab a stack of tortillas, and dinner's done. Call for today's selection and pricing.</p>
+  <div class="menu">
+   <article class="dish"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 26c4-10 14-14 22-12 4 1 6 4 6 8-6 6-18 8-28 4z" fill="#c8742c" stroke="#2b1810" stroke-width="2"/></svg></div><h3>Carnitas</h3><em>por libra</em><p>Slow-cooked pork carnitas, sold by the pound — perfect for tacos at home.</p></article>
+   <article class="dish"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M6 24l6-10 6 6 5-9 6 7 6-4 1 10-15 5z" fill="#f2c27a" stroke="#2b1810" stroke-width="2" stroke-linejoin="round"/></svg></div><h3>Chicharrones</h3><em>estilo Michoacán</em><p>Michoacán-style chicharrones — the shop's namesake and a local favorite.</p></article>
+   <article class="dish"><div class="ic"><svg viewBox="0 0 40 40" aria-hidden="true"><ellipse cx="20" cy="26" rx="15" ry="6" fill="#f2dca6" stroke="#2b1810" stroke-width="2"/><ellipse cx="20" cy="21" rx="15" ry="6" fill="#f7e7bf" stroke="#2b1810" stroke-width="2"/><ellipse cx="20" cy="16" rx="15" ry="6" fill="#fff3d6" stroke="#2b1810" stroke-width="2"/></svg></div><h3>Fresh Tortillas</h3><em>para llevar</em><p>Fresh tortillas to go with your order of meat.</p></article>
+  </div>
+  <div class="special"><div><b>Taco Thursday</b><br><span>Ask about our Thursday carnitas taco special.</span></div><a class="btn btn-g" href="tel:+13035377195">Call to confirm</a></div>
+ </div>
+</section>
+
+<section class="trust" id="about">
+ <div class="picado p2" aria-hidden="true"></div>
+ <div class="wrap">
+  <div>
+   <span class="tag" style="color:var(--gold)">Sobre nosotros</span>
+   <h2>A hidden gem on Newport Street</h2>
+   <p>Chicharrones Imperio is a small Mexican meat shop tucked away in Commerce City. Customers describe it as clean and welcoming, and come back for the carnitas and chicharrones.</p>
+   <div class="pts">
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10" fill="none" stroke="#f2a93b" stroke-width="3"/></svg>Carnitas and chicharrones by the pound</div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10" fill="none" stroke="#f2a93b" stroke-width="3"/></svg>Fresh tortillas to take home</div>
+    <div><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 5 5 9-10" fill="none" stroke="#f2a93b" stroke-width="3"/></svg>Great for family dinners and parties</div>
+   </div>
+  </div>
+  <div class="seal">
+   <svg viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="40" fill="none" stroke="#f2a93b" stroke-width="4"/><circle cx="43" cy="43" r="31" fill="#f2a93b"/><path d="m29 44 10 10 19-21" fill="none" stroke="#2b1810" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div><b>USDA-inspected establishment</b><span>Chicharrones Imperio LLC is a federally inspected meat establishment (USDA FSIS est. M3008), granted in April 2025.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="wrap">
+  <div class="vcard">
+   <span class="tag">Visítanos</span>
+   <h3>Find us</h3>
+   <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a3201f" d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><div>7155 Newport St<br>Commerce City, CO 80022</div></div>
+   <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#a3201f" d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><div><a href="tel:+13035377195">(303) 537-7195</a></div></div>
+   <div class="row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#a3201f" stroke-width="2.4"/><path d="M12 7v5l3 2" stroke="#a3201f" stroke-width="2.4" fill="none"/></svg><div><b>Hours</b><br>Please call for today's hours and availability.</div></div>
+   <div class="cta" style="margin-top:16px"><a class="btn btn-g" href="https://www.google.com/maps/dir/?api=1&amp;destination=7155%20Newport%20St%2C%20Commerce%20City%2C%20CO%2080022" rel="noopener">Get Directions</a></div>
+  </div>
+  <iframe class="map" title="Map to Chicharrones Imperio, 7155 Newport St, Commerce City" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=7155%20Newport%20St%2C%20Commerce%20City%2C%20CO%2080022&amp;output=embed"></iframe>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap">
+  <span class="tag" style="color:var(--gold)">Fiestas · Reuniones · Familia</span>
+  <h2>Feeding a crowd?</h2>
+  <p>Call ahead to place a larger order of carnitas and chicharrones for your next party or family gathering.</p>
+  <div class="cta"><a class="btn btn-g" href="tel:+13035377195">Call (303) 537-7195</a></div>
+  <form class="oform" action="mailto:" method="post" enctype="text/plain" aria-label="Order request">
+   <div class="r2"><label>Name<input name="name" autocomplete="name" required></label><label>Phone<input name="phone" type="tel" autocomplete="tel" required></label></div>
+   <div class="r2"><label>Pickup date<input name="date" type="date"></label><label>What would you like?<select name="item"><option>Carnitas</option><option>Chicharrones</option><option>Both</option></select></label></div>
+   <label>How many people / pounds?<textarea name="details" rows="3" placeholder="e.g. party for 25, about 8 lb carnitas + tortillas"></textarea></label>
+   <button class="btn btn-g" type="submit">Send order request</button>
+  </form>
+ </div>
+</section>
+</main>
+<footer>
+ <div class="wrap">
+  <div><b style="color:#fff;font-family:'Alfa Slab One'">Chicharrones Imperio</b><br>7155 Newport St · Commerce City, CO 80022</div>
+  <div><a href="tel:+13035377195">(303) 537-7195</a></div>
+  <p class="note">Concept preview prepared for Chicharrones Imperio by Buildwell Partners. Not the business's official website.</p>
+ </div>
+</footer>
+</body>
+</html>
