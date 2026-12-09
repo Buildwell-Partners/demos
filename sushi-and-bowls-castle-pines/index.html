@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Sushi &amp; Bowls | Japanese-Korean Kitchen in Castle Pines, CO</title>
+<meta name="description" content="Sushi & Bowls — a family-owned Japanese-Korean restaurant in The Shoppes at Castle Pines. Specialty rolls, bulgogi and galbi rice bowls, gyoza and tempura. Dine-in and takeout. Call 303-284-7166.">
+<style>
+@font-face{font-family:"Zen Maru Gothic";src:url(fonts/zen-maru-gothic-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Zen Maru Gothic";src:url(fonts/zen-maru-gothic-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --ink:#1d1a17;--nori:#26352b;--nori-2:#33473a;--rice:#fbf8f2;--sand:#f1ebe0;
+  --salmon:#f2795a;--salmon-d:#d95c3d;--tuna:#c8323b;--wasabi:#a3c06b;--sesame:#e8d9b5;
+  --muted:#6c655c;--r:20px;--max:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"DM Sans",system-ui,-apple-system,Segoe UI,sans-serif;background:var(--rice);color:var(--ink);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+svg{display:block}
+h1,h2,h3{font-family:"Zen Maru Gothic","DM Sans",sans-serif;font-weight:700;line-height:1.1;letter-spacing:-.01em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+:focus-visible{outline:3px solid var(--salmon);outline-offset:3px}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--salmon-d)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 26px;font-size:16px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s;white-space:nowrap}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px}
+.btn-salmon{background:var(--salmon);color:#1d1a17}.btn-salmon:hover{background:#f68c70}
+.btn-dark{background:var(--nori);color:#fff}.btn-dark:hover{background:var(--nori-2)}
+.btn-line{border-color:var(--ink);color:var(--ink)}.btn-line:hover{background:var(--ink);color:#fff}
+.btn-sm{padding:10px 18px;font-size:15px}
+
+header{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.94);backdrop-filter:blur(10px);border-bottom:1px solid #e9e1d3}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand svg{width:40px;height:40px;flex:none}
+.brand b{font-family:"Zen Maru Gothic",sans-serif;font-size:23px;font-weight:700;line-height:1}
+.brand b i{font-style:normal;color:var(--salmon-d)}
+nav ul{display:none;list-style:none;gap:28px}
+nav a{text-decoration:none;font-weight:700;font-size:15px;color:#4a443d}
+nav a:hover{color:var(--salmon-d)}
+
+.hero{padding:0;overflow:hidden}
+.hero .wrap{display:grid;gap:30px;padding-top:44px;padding-bottom:60px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #e9e1d3;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;color:#4a443d}
+.pill .flag{display:flex;gap:4px}
+.pill .flag i{width:10px;height:10px;border-radius:50%;display:block}
+.hero h1{font-size:clamp(44px,8.5vw,86px);margin:18px 0 14px}
+.hero h1 .amp{color:var(--salmon)}
+.hero .lead{font-size:clamp(17px,2.1vw,20px);color:#4a443d;max-width:540px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.chip{background:var(--sand);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700;color:#4a443d}
+.chip b{color:var(--salmon-d)}
+.plate{position:relative;max-width:480px;width:100%;margin:0 auto}
+
+section{padding:76px 0}
+.sec-head{max-width:640px;margin-bottom:40px}
+.sec-head h2{font-size:clamp(34px,5.2vw,52px);margin:10px 0 12px}
+.sec-head p{color:var(--muted)}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+
+/* menu */
+.menu{background:var(--nori);color:#fff;border-radius:36px 36px 0 0}
+.menu .sec-head p{color:#c4cfc6}.menu .eyebrow{color:var(--wasabi)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.tab{background:transparent;border:1.5px solid #4d6353;color:#dfe7e0;border-radius:999px;padding:9px 18px;font:inherit;font-weight:700;font-size:15px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--salmon);border-color:var(--salmon);color:#1d1a17}
+.panel{display:none}
+.panel.active{display:grid;gap:16px}
+.item{display:flex;gap:16px;align-items:center;background:var(--nori-2);border-radius:18px;padding:18px}
+.item .art{flex:none;width:64px;height:64px}
+.item h3{font-size:21px;margin-bottom:2px}
+.item p{color:#c4cfc6;font-size:15.5px}
+.item .fav{display:inline-block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;background:var(--wasabi);color:var(--nori);border-radius:999px;padding:2px 9px;margin-left:6px;vertical-align:3px}
+.menu-note{margin-top:26px;color:#c4cfc6;font-size:15px}
+.menu-note a{color:#fff}
+
+/* owners */
+.owners{background:var(--sand)}
+.own-grid{display:grid;gap:34px;align-items:center}
+.own-card{background:#fff;border-radius:28px;padding:30px;box-shadow:0 24px 50px -28px rgba(29,26,23,.35)}
+.own-card p{margin-bottom:14px;color:#3f3a34}
+.own-art{border-radius:28px;background:var(--rice);aspect-ratio:5/4;display:grid;place-items:center;padding:24px;border:1px solid #e9e1d3}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px}
+.stat{background:var(--sand);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:26px;color:var(--salmon-d);line-height:1.1}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* love */
+.love-grid{display:grid;gap:16px}
+.love{border:1.5px solid #e9e1d3;border-radius:var(--r);padding:24px;background:#fff}
+.love .dot{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;margin-bottom:12px}
+.love h3{font-size:22px;margin-bottom:6px}
+.love p{color:var(--muted);font-size:16px}
+.rating-row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.rating{display:flex;align-items:center;gap:12px;background:var(--ink);color:#fff;border-radius:16px;padding:14px 20px}
+.rating b{font-family:"Zen Maru Gothic",sans-serif;font-size:32px}
+.rating .st{color:var(--salmon);letter-spacing:2px}
+.rating span{font-size:14px;color:#cfc8bd}
+
+/* visit */
+.visit{background:var(--rice)}
+.visit-grid{display:grid;gap:20px}
+.card{background:#fff;border:1.5px solid #e9e1d3;border-radius:var(--r);padding:26px}
+.card h3{font-size:26px;margin-bottom:12px}
+.line{display:flex;gap:12px;margin-bottom:14px}
+.line svg{flex:none;width:22px;height:22px;color:var(--salmon-d);margin-top:3px}
+.map{border-radius:var(--r);overflow:hidden;border:1.5px solid #e9e1d3;min-height:320px;background:#ece4d6}
+.map iframe{width:100%;height:100%;min-height:320px;border:0;display:block}
+.small{font-size:14px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--ink);color:#fff}
+.contact .sec-head p{color:#cfc8bd}.contact .eyebrow{color:var(--salmon)}
+.contact-grid{display:grid;gap:22px}
+.callbox{border-radius:var(--r);padding:28px;background:linear-gradient(140deg,var(--salmon) 0%,#f39a6f 100%);color:#1d1a17}
+.callbox a.ph{display:block;font-family:"Zen Maru Gothic",sans-serif;font-size:clamp(36px,6vw,50px);font-weight:700;text-decoration:none;margin:6px 0 12px}
+form{display:grid;gap:14px;background:#fff;color:var(--ink);border-radius:var(--r);padding:26px}
+label{font-size:14px;font-weight:700;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #ddd4c4;border-radius:12px;background:var(--rice);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--salmon);box-shadow:0 0 0 3px rgba(242,121,90,.2)}
+.row2{display:grid;gap:14px}
+#formMsg{display:none;background:#eef5e3;color:#3c5a1f;border-radius:12px;padding:12px 14px;font-size:15px}
+
+footer{background:#121010;color:#a59d92;padding:30px 0 24px;font-size:14px}
+footer .wrap{display:grid;gap:12px}
+footer a{color:#efe8dc}
+.disclaimer{border-top:1px solid #2a2622;padding-top:12px;font-size:12.5px;color:#7e766b}
+
+.mobile-bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.mobile-bar .btn{flex:1;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+body{padding-bottom:84px}
+
+@media (min-width:720px){
+  .panel.active{grid-template-columns:1fr 1fr}
+  .love-grid{grid-template-columns:repeat(3,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+}
+@media (min-width:960px){
+  nav ul{display:flex}
+  .hero .wrap{grid-template-columns:1.1fr 1fr;padding-top:70px;padding-bottom:90px}
+  .own-grid{grid-template-columns:1fr 1.1fr}
+  .visit-grid{grid-template-columns:1fr 1.5fr}
+  .contact-grid{grid-template-columns:.9fr 1.1fr}
+  section{padding:100px 0}
+  .menu{border-radius:56px 56px 0 0}
+  .mobile-bar{display:none}body{padding-bottom:0}
+}
+@media (max-width:420px){.brand b{font-size:20px}.btn-sm{padding:9px 14px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"Sushi & Bowls",
+  "servesCuisine":["Japanese","Korean","Sushi"],
+  "telephone":"+1-303-284-7166",
+  "address":{"@type":"PostalAddress","streetAddress":"7298 Lagae Rd, Ste B","addressLocality":"Castle Pines","addressRegion":"CO","postalCode":"80108","addressCountry":"US"},
+  "founder":[{"@type":"Person","name":"Hae Lee"},{"@type":"Person","name":"Yong Kim"}]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header><div class="wrap">
+  <a class="brand" href="#top" aria-label="Sushi and Bowls home">
+    <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#26352b"/><circle cx="20" cy="20" r="12" fill="#fbf8f2"/><circle cx="20" cy="20" r="6.5" fill="#f2795a"/><path d="M17 18.5c2-1.5 4-1.5 6 0" stroke="#fbf8f2" stroke-width="1.5" fill="none"/></svg>
+    <b>Sushi <i>&amp;</i> Bowls</b>
+  </a>
+  <nav aria-label="Main"><ul>
+    <li><a href="#menu">Menu</a></li>
+    <li><a href="#story">Our Story</a></li>
+    <li><a href="#love">Reviews</a></li>
+    <li><a href="#visit">Visit</a></li>
+  </ul></nav>
+  <a class="btn btn-dark btn-sm" href="tel:+13032847166">Call to order</a>
+</div></header>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <span class="pill"><span class="flag" aria-hidden="true"><i style="background:#c8323b"></i><i style="background:#26352b"></i></span>Japanese · Korean · Castle Pines</span>
+      <h1>Sushi <span class="amp">&amp;</span> Bowls</h1>
+      <p class="lead">Specialty rolls and hearty Korean rice bowls, made by a husband-and-wife team in The Shoppes at Castle Pines. Stay for lunch or grab dinner to go.</p>
+      <div class="cta-row">
+        <a class="btn btn-salmon" href="tel:+13032847166"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Call 303-284-7166</a>
+        <a class="btn btn-line" href="#menu">See the menu</a>
+      </div>
+      <div class="chips">
+        <span class="chip"><b>4.8★</b> · 152 reviews on Restaurantji</span>
+        <span class="chip"><b>4.5★</b> on Yelp</span>
+        <span class="chip">Dine-in &amp; takeout</span>
+      </div>
+    </div>
+    <div class="plate" aria-hidden="true">
+      <svg viewBox="0 0 480 420" width="100%">
+        <circle cx="250" cy="210" r="190" fill="#f1ebe0"/>
+        <!-- board -->
+        <rect x="60" y="230" width="300" height="110" rx="18" fill="#26352b" transform="rotate(-8 210 285)"/>
+        <!-- rolls -->
+        <g transform="rotate(-8 210 285)">
+          <g transform="translate(110 285)"><circle r="34" fill="#1d1a17"/><circle r="26" fill="#fbf8f2"/><circle r="12" fill="#f2795a"/><circle cx="-6" cy="5" r="5" fill="#a3c06b"/></g>
+          <g transform="translate(190 285)"><circle r="34" fill="#1d1a17"/><circle r="26" fill="#fbf8f2"/><circle r="12" fill="#c8323b"/><circle cx="6" cy="-5" r="5" fill="#a3c06b"/></g>
+          <g transform="translate(270 285)"><circle r="34" fill="#1d1a17"/><circle r="26" fill="#fbf8f2"/><circle r="12" fill="#f2795a"/><circle cx="-4" cy="-6" r="5" fill="#e8d9b5"/></g>
+          <ellipse cx="335" cy="285" rx="14" ry="10" fill="#a3c06b"/>
+        </g>
+        <!-- bowl -->
+        <ellipse cx="330" cy="150" rx="110" ry="30" fill="#c8323b"/>
+        <path d="M220 150h220a110 90 0 0 1-220 0z" fill="#1d1a17"/>
+        <path d="M232 168h196" stroke="#c8323b" stroke-width="6"/>
+        <ellipse cx="330" cy="150" rx="100" ry="24" fill="#fbf8f2"/>
+        <path d="M260 146c18-14 40-14 58-4" stroke="#8a4b2a" stroke-width="16" stroke-linecap="round" fill="none"/>
+        <path d="M330 140c16-8 36-6 52 4" stroke="#a3c06b" stroke-width="12" stroke-linecap="round" fill="none"/>
+        <circle cx="300" cy="158" r="9" fill="#f2c94c"/><circle cx="300" cy="158" r="4" fill="#f2795a"/>
+        <g fill="#1d1a17"><circle cx="285" cy="138" r="1.8"/><circle cx="292" cy="146" r="1.8"/><circle cx="315" cy="136" r="1.8"/><circle cx="352" cy="148" r="1.8"/></g>
+        <!-- chopsticks -->
+        <path d="M120 70l200 90M134 58l196 96" stroke="#e8d9b5" stroke-width="8" stroke-linecap="round"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="menu" id="menu">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">The menu</span>
+      <h2>Rolls on one side. Bowls on the other.</h2>
+      <p>A few of the dishes guests talk about most. Call for the full menu, prices and today's specials.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Menu categories">
+      <button class="tab" role="tab" aria-selected="true" aria-controls="p-rolls" id="t-rolls">Specialty Rolls</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-bowls" id="t-bowls">Rice Bowls</button>
+      <button class="tab" role="tab" aria-selected="false" aria-controls="p-small" id="t-small">Small Plates</button>
+    </div>
+    <div class="panel active" id="p-rolls" role="tabpanel" aria-labelledby="t-rolls">
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1d1a17"/><circle cx="32" cy="32" r="22" fill="#fbf8f2"/><circle cx="32" cy="32" r="10" fill="#f2795a"/><circle cx="27" cy="36" r="4" fill="#a3c06b"/></svg><div><h3>Castle Pines Roll <span class="fav">Local favorite</span></h3><p>The house roll named for the neighborhood — one of the most recommended orders.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1d1a17"/><circle cx="32" cy="32" r="22" fill="#fbf8f2"/><circle cx="32" cy="32" r="10" fill="#c8323b"/></svg><div><h3>Spicy Tuna Roll</h3><p>A classic that regulars order again and again.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1d1a17"/><circle cx="32" cy="32" r="22" fill="#fbf8f2"/><circle cx="32" cy="32" r="10" fill="#f2c94c"/></svg><div><h3>Lemon Roll</h3><p>A roll guests say they haven't found anywhere else.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="#1d1a17"/><circle cx="32" cy="32" r="22" fill="#fbf8f2"/><circle cx="32" cy="32" r="10" fill="#f6a07f"/></svg><div><h3>Salmon Rolls &amp; More</h3><p>Salmon options and a full lineup of rolls — ask what's fresh today.</p></div></div>
+    </div>
+    <div class="panel" id="p-bowls" role="tabpanel" aria-labelledby="t-bowls">
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30h52a26 22 0 0 1-52 0z" fill="#c8323b"/><ellipse cx="32" cy="30" rx="26" ry="7" fill="#fbf8f2"/><path d="M18 29c6-4 12-4 18 0" stroke="#8a4b2a" stroke-width="5" stroke-linecap="round" fill="none"/></svg><div><h3>Bulgogi Bowl <span class="fav">Must-try</span></h3><p>Korean barbecue beef over rice — called out as a must-try bowl in the local paper.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30h52a26 22 0 0 1-52 0z" fill="#26352b"/><ellipse cx="32" cy="30" rx="26" ry="7" fill="#fbf8f2"/><path d="M18 29c6-4 12-4 18 0M34 30c4-3 8-3 12 0" stroke="#5c2f1d" stroke-width="5" stroke-linecap="round" fill="none"/></svg><div><h3>Galbi Bowl</h3><p>Korean-style short rib served over rice.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30h52a26 22 0 0 1-52 0z" fill="#f2795a"/><ellipse cx="32" cy="30" rx="26" ry="7" fill="#fbf8f2"/><circle cx="24" cy="28" r="4" fill="#d9a441"/><circle cx="34" cy="27" r="4" fill="#d9a441"/><circle cx="42" cy="29" r="3.5" fill="#d9a441"/></svg><div><h3>Korean Crunchy Chicken Bowl</h3><p>A crowd favorite — and guests say the bowls are huge.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M6 30h52a26 22 0 0 1-52 0z" fill="#1d1a17"/><ellipse cx="32" cy="30" rx="26" ry="7" fill="#fbf8f2"/><path d="M20 29h24" stroke="#26352b" stroke-width="5" stroke-linecap="round"/></svg><div><h3>Kimmari</h3><p>Korean fried seaweed rolls that reviewers call a must-try.</p></div></div>
+    </div>
+    <div class="panel" id="p-small" role="tabpanel" aria-labelledby="t-small">
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><path d="M10 40c0-14 10-24 22-24s22 10 22 24z" fill="#e8d9b5"/><path d="M16 36c4-4 8-4 12 0s8 4 12 0 8-4 10 0" stroke="#c9a970" stroke-width="2" fill="none"/></svg><div><h3>Gyoza</h3><p>Pan-fried dumplings, a favorite starter.</p></div></div>
+      <div class="item"><svg class="art" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="22" width="40" height="22" rx="10" fill="#f2c94c"/><path d="M16 28l6 4 6-4 6 4 6-4 6 4" stroke="#d9a441" stroke-width="2" fill="none"/></svg><div><h3>Tempura &amp; Tofu Tempura</h3><p>Light, crispy tempura — the tofu version gets its own fans.</p></div></div>
+    </div>
+    <p class="menu-note">Dietary questions? Staff are known for patiently walking guests through the menu — just ask, or call <a href="tel:+13032847166">303-284-7166</a>.</p>
+  </div>
+</section>
+
+<section class="owners" id="story">
+  <div class="wrap own-grid">
+    <div class="own-art" aria-hidden="true">
+      <svg viewBox="0 0 400 320" width="100%">
+        <rect x="40" y="40" width="320" height="240" rx="26" fill="#26352b"/>
+        <circle cx="150" cy="160" r="70" fill="#c8323b"/>
+        <path d="M150 90a70 70 0 0 1 0 140a35 35 0 0 1 0-70a35 35 0 0 0 0-70z" fill="#1f4f8f"/>
+        <circle cx="270" cy="160" r="70" fill="#fbf8f2"/>
+        <circle cx="270" cy="160" r="34" fill="#c8323b"/>
+        <text x="210" y="262" text-anchor="middle" font-family="Zen Maru Gothic,DM Sans,sans-serif" font-size="20" font-weight="700" fill="#e8d9b5" letter-spacing="4">KOREA · JAPAN</text>
+      </svg>
+    </div>
+    <div class="own-card">
+      <span class="eyebrow">Our story</span>
+      <h2 style="font-size:clamp(32px,4.6vw,46px);margin:10px 0 16px">Two cuisines. One family kitchen.</h2>
+      <p>Sushi &amp; Bowls is owned by Hae Lee and Yong Kim, a married couple from Castle Rock who brought the flavors of Korea and Japan together under one roof in The Shoppes at Castle Pines.</p>
+      <p>Before opening their own place, Yong cooked in the kitchens of Denver sushi spots Sushi Den and Sushi Katsu. Today the menu pairs that sushi experience with comforting Korean rice bowls — so the whole table can find something they love.</p>
+      <div class="stats">
+        <div class="stat"><b>Family-owned</b><span>Hae Lee &amp; Yong Kim</span></div>
+        <div class="stat"><b>Castle Pines</b><span>The Shoppes at Castle Pines</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="love">
+  <div class="wrap">
+    <div class="sec-head center" style="text-align:center">
+      <span class="eyebrow">What guests say</span>
+      <h2>Why people keep coming back</h2>
+      <p>Themes that show up again and again in public reviews.</p>
+    </div>
+    <div class="love-grid">
+      <div class="love"><div class="dot" style="background:#fde3da"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#d95c3d" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div><h3>The rolls</h3><p>The Castle Pines roll and spicy tuna roll get the most love, with the Lemon Roll as a one-of-a-kind pick.</p></div>
+      <div class="love"><div class="dot" style="background:#e7efdb"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#5b7a2c" stroke-width="2" aria-hidden="true"><path d="M3 11h18a9 8 0 0 1-18 0z"/></svg></div><h3>Big, satisfying bowls</h3><p>Generous rice bowls — bulgogi, galbi and crunchy chicken — that guests describe as huge and delicious.</p></div>
+      <div class="love"><div class="dot" style="background:#ece6da"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#4a443d" stroke-width="2" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/></svg></div><h3>Kind, patient service</h3><p>A quiet, relaxed room and staff who take time to explain the menu and help with dietary needs.</p></div>
+    </div>
+    <div class="rating-row" style="justify-content:center">
+      <div class="rating"><b>4.8</b><div><div class="st" aria-hidden="true">★★★★★</div><span>152 reviews · Restaurantji</span></div></div>
+      <div class="rating"><b>4.5</b><div><div class="st" aria-hidden="true">★★★★½</div><span>Yelp</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="visit" id="visit" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Visit</span>
+      <h2>Find us in The Shoppes at Castle Pines</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="card">
+        <h3>Location &amp; hours</h3>
+        <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><div><strong>7298 Lagae Rd, Ste B</strong><br>Castle Pines, CO 80108</div></div>
+        <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><strong>Hours</strong><br><span class="small">Please call <a href="tel:+13032847166">303-284-7166</a> for today's hours.</span></div></div>
+        <div class="line"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16l-1.5 12a2 2 0 0 1-2 1.8h-9a2 2 0 0 1-2-1.8z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/></svg><div><strong>Dine-in &amp; takeout</strong><br><span class="small">Call ahead and your order will be ready to pick up.</span></div></div>
+        <a class="btn btn-dark btn-sm" style="margin-top:8px" href="https://www.google.com/maps/dir/?api=1&amp;destination=7298+Lagae+Rd+Ste+B%2C+Castle+Pines%2C+CO+80108" target="_blank" rel="noopener">Get directions</a>
+      </div>
+      <div class="map">
+        <iframe title="Map to Sushi and Bowls" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=7298%20Lagae%20Rd%20Ste%20B%2C%20Castle%20Pines%2C%20CO%2080108&amp;output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Order &amp; questions</span>
+      <h2>Hungry? Give us a call.</h2>
+      <p>Takeout orders, menu or allergy questions — call the restaurant or send a quick note.</p>
+    </div>
+    <div class="contact-grid">
+      <div class="callbox">
+        <span class="eyebrow" style="color:#1d1a17">Call to order</span>
+        <a class="ph" href="tel:+13032847166">303-284-7166</a>
+        <p>7298 Lagae Rd, Ste B · Castle Pines, CO 80108</p>
+      </div>
+      <form id="msgForm" novalidate>
+        <div class="row2">
+          <label>Name<input name="name" autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>Topic
+          <select name="topic"><option>Takeout order</option><option>Allergy or dietary question</option><option>Something else</option></select>
+        </label>
+        <label>Message<textarea name="msg" rows="4"></textarea></label>
+        <button class="btn btn-salmon" type="submit">Send message</button>
+        <p id="formMsg" role="status">Thanks! This is a preview form — on the live site your note would go straight to the restaurant. For now, please call 303-284-7166.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><strong style="color:#fff">Sushi &amp; Bowls</strong> · 7298 Lagae Rd, Ste B, Castle Pines, CO 80108 · <a href="tel:+13032847166">303-284-7166</a></div>
+    <div class="disclaimer">Concept preview prepared for Sushi &amp; Bowls by Buildwell Partners. Not the business's official website.</div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn-salmon" href="tel:+13032847166">Call to order</a>
+  <a class="btn btn-dark" href="#menu">Menu</a>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.setAttribute('aria-selected','false');document.getElementById(x.getAttribute('aria-controls')).classList.remove('active');});
+    t.setAttribute('aria-selected','true');document.getElementById(t.getAttribute('aria-controls')).classList.add('active');
+  });});
+  document.getElementById('msgForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formMsg').style.display='block';});
+})();
+</script>
+</body>
+</html>
