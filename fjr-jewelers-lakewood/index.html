@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>FJR Jewelers | Custom Rings, Jewelry Repair &amp; Appraisals in Lakewood, CO</title>
+<meta name="description" content="FJR Jewelers is an independent jeweler at 8790 W Colfax Ave in Lakewood, CO: custom engagement rings and design, jewelry repair, ring resizing, cleaning, appraisals and vintage pieces. Call (303) 233-0066.">
+<meta name="theme-color" content="#14213d">
+<style>
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Jost";src:url(fonts/jost-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+:root{
+  --navy:#14213d;--navy2:#1c2c50;--gold:#c9a24a;--gold-l:#e6cf8f;--ivory:#faf7f0;--sand:#f1ebdd;
+  --ink:#1b2233;--muted:#5d6475;--line:#e4dccb;--max:1140px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Jost,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--ivory);color:var(--ink);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:80px}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+header.nav{position:sticky;top:0;z-index:50;background:rgba(250,247,240,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.mono{width:44px;height:44px;border:1.5px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-weight:600;font-size:17px;letter-spacing:.06em;color:var(--navy);flex:none}
+.brand b{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:24px;letter-spacing:.14em;line-height:1;display:block;color:var(--navy)}
+.brand small{display:block;font-size:10.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.nav-links{display:none;list-style:none;gap:30px}
+.nav-links a{text-decoration:none;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.nav-links a:hover{color:var(--navy)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;font-weight:500;letter-spacing:.08em;text-transform:uppercase;font-size:14px;padding:15px 26px;border:1.5px solid transparent;border-radius:2px;cursor:pointer;font-family:inherit;transition:background .2s,color .2s}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-gold:hover{background:var(--gold-l)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy2)}
+.btn-line{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.08)}
+.btn-sm{padding:11px 16px;font-size:13px;white-space:nowrap}
+
+.hero{background:radial-gradient(700px 400px at 80% 30%,rgba(201,162,74,.22),transparent 65%),linear-gradient(160deg,var(--navy2),var(--navy) 70%);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{display:grid;gap:40px;padding-top:62px;padding-bottom:78px;align-items:center;position:relative}
+.over{font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-l)}
+.hero h1{font-size:clamp(44px,8vw,82px);font-weight:500;margin:16px 0 20px}
+.hero h1 i{color:var(--gold-l);font-weight:500}
+.lead{font-size:clamp(17px,2.1vw,19.5px);color:#d6dbe7;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:32px;color:#c3c9d8;font-size:15px}
+.meta b{color:#fff}
+.stars{color:var(--gold-l);letter-spacing:2px}
+.ring-art{justify-self:center;width:100%;max-width:300px}
+@media (min-width:980px){.ring-art{max-width:420px}}
+.ring-art svg{width:100%;height:auto}
+
+section{padding:84px 0}
+.sec-head{max-width:640px;margin-bottom:42px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head .over{color:#9a7a2e}
+.sec-head h2{font-size:clamp(34px,5vw,52px);color:var(--navy);margin:10px 0 14px}
+.sec-head p{color:var(--muted)}
+.rule{width:60px;height:1px;background:var(--gold);margin:18px auto 0}
+
+.svc{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc article{background:#fff;padding:32px 28px}
+.svc svg{width:38px;height:38px;stroke:var(--gold);fill:none;stroke-width:1.4;margin-bottom:16px}
+.svc h3{font-size:27px;color:var(--navy);margin-bottom:8px}
+.svc p{color:var(--muted);font-size:16px}
+
+.custom{background:var(--sand)}
+.custom .wrap{display:grid;gap:40px;align-items:center}
+.steps{list-style:none;display:grid;gap:20px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:52px 1fr;gap:16px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s,decimal-leading-zero);font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold);line-height:1;border-top:1px solid var(--gold);padding-top:8px}
+.steps b{display:block;font-size:18px;color:var(--navy);font-weight:500}
+.steps span{color:var(--muted);font-size:16px}
+.gem-panel{background:var(--navy);border-radius:4px;padding:34px;color:#fff;text-align:center}
+.gem-panel svg{width:160px;height:auto;margin:0 auto 18px}
+.gem-panel h3{font-size:30px;font-weight:500;margin-bottom:8px}
+.gem-panel p{color:#c3c9d8;margin-bottom:22px}
+
+.about{display:grid;gap:40px;align-items:center}
+.about p{color:#3c4458;margin-bottom:16px}
+.score{border:1px solid var(--line);background:#fff;padding:34px;text-align:center}
+.score b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:84px;line-height:1;color:var(--navy);display:block}
+.score .stars{color:var(--gold);font-size:24px}
+.score span{display:block;color:var(--muted);margin-top:6px}
+.praise{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.praise em{font-style:normal;font-size:14px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;color:#3c4458;background:var(--ivory)}
+
+.visit{display:grid;gap:24px}
+.map{border:1px solid var(--line);min-height:330px;background:#eee}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.card{background:#fff;border:1px solid var(--line);padding:30px}
+.card h3{font-size:28px;color:var(--navy);margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse;font-size:16px}
+.hours td{padding:10px 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:500}
+.hours tr.closed td:last-child{color:var(--muted);font-weight:400}
+.info{display:grid;gap:12px;margin-top:20px}
+.info a{display:flex;gap:12px;text-decoration:none;align-items:flex-start}
+.info svg{width:19px;height:19px;flex:none;stroke:var(--gold);fill:none;stroke-width:1.8;margin-top:4px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;gap:34px}
+.contact .sec-head h2{color:#fff}
+.contact .sec-head p{color:#c3c9d8}
+.contact .sec-head .over{color:var(--gold-l)}
+form{display:grid;gap:14px}
+label{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#c3c9d8}
+input,select,textarea{width:100%;font:inherit;font-size:16px;letter-spacing:0;text-transform:none;margin-top:6px;padding:13px 14px;border:1px solid #3a4a70;background:#1a2747;color:#fff;border-radius:2px}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;gap:14px}
+.ok{display:none;background:rgba(201,162,74,.15);border:1px solid var(--gold);color:#fff;padding:14px}
+.side{border:1px solid #3a4a70;padding:30px;align-self:start}
+.side h3{font-size:30px;font-weight:500;margin-bottom:10px}
+.side p{color:#c3c9d8;margin-bottom:20px}
+
+footer{background:#0d1629;color:#a9b0c2;padding:38px 0 26px;font-size:15px}
+footer .wrap{display:grid;gap:14px}
+footer a{color:#fff}
+.disclaimer{font-size:12.5px;color:#7f879b;border-top:1px solid #24304d;padding-top:16px}
+
+.mobile-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.mobile-call .btn{flex:1;box-shadow:0 10px 26px rgba(0,0,0,.25)}
+
+@media (min-width:720px){
+  .svc{grid-template-columns:repeat(2,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .nav-links{display:flex}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:86px;padding-bottom:100px}
+  .svc{grid-template-columns:repeat(3,1fr)}
+  .custom .wrap{grid-template-columns:1.2fr .8fr}
+  .about{grid-template-columns:1.2fr .8fr}
+  .visit{grid-template-columns:1.2fr .8fr}
+  .contact .wrap{grid-template-columns:1.2fr .8fr}
+  .mobile-call{display:none}
+  body{padding-bottom:0}
+  footer .wrap{grid-template-columns:1fr auto}
+  .disclaimer{grid-column:1/-1}
+}
+.lbl{display:none}
+.brand b{white-space:nowrap}
+@media (max-width:420px){.btn-sm .num{display:none}.btn-sm .lbl{display:inline}.brand small{letter-spacing:.12em}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"JewelryStore",
+  "name":"FJR Jewelers",
+  "telephone":"+1-303-233-0066",
+  "address":{"@type":"PostalAddress","streetAddress":"8790 W Colfax Ave Ste 101","addressLocality":"Lakewood","addressRegion":"CO","postalCode":"80215","addressCountry":"US"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Monday","opens":"10:30","closes":"18:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday"],"opens":"10:30","closes":"17:00"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"11:00","closes":"16:00"}
+  ],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"56"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="FJR Jewelers home">
+      <span class="mono" aria-hidden="true">FJR</span>
+      <span><b>FJR</b><small>Jewelers · Lakewood</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#services">Services</a></li>
+      <li><a href="#custom">Custom</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Visit</a></li>
+    </ul>
+    <a class="btn btn-navy btn-sm" href="tel:+13032330066">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="num">(303) 233-0066</span><span class="lbl">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="over">Independent jeweler · W Colfax, Lakewood</span>
+      <h1>Jewelry made <i>personal</i>, cared for properly.</h1>
+      <p class="lead">Custom engagement rings and designs, expert repair, ring resizing, cleaning and appraisals, from a small, independently owned shop on West Colfax.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+13032330066">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call the shop
+        </a>
+        <a class="btn btn-line" href="#contact">Book a consultation</a>
+      </div>
+      <div class="meta">
+        <span><span class="stars" aria-hidden="true">★★★★★</span> <b>4.7</b> from 56 Google reviews</span>
+        <span>Walk-ins welcome <b>Mon–Sat</b></span>
+      </div>
+    </div>
+    <div class="ring-art" aria-hidden="true">
+      <svg viewBox="0 0 400 360">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3e2ae"/><stop offset=".5" stop-color="#c9a24a"/><stop offset="1" stop-color="#8d6c25"/></linearGradient>
+          <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#cfe0f5"/><stop offset="1" stop-color="#8fb0d9"/></linearGradient>
+          <radialGradient id="glow"><stop offset="0" stop-color="rgba(230,207,143,.35)"/><stop offset="1" stop-color="rgba(230,207,143,0)"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="190" r="170" fill="url(#glow)"/>
+        <ellipse cx="200" cy="230" rx="112" ry="104" fill="none" stroke="url(#g1)" stroke-width="20"/>
+        <path d="M150 128 L250 128 L276 100 L232 70 L168 70 L124 100 Z" fill="url(#g2)" stroke="#e6cf8f" stroke-width="2"/>
+        <path d="M124 100 L276 100 M168 70 L184 100 L200 70 L216 100 L232 70 M150 128 L184 100 M250 128 L216 100 M200 128 L184 100 M200 128 L216 100" stroke="#9bb6dc" stroke-width="1.4" fill="none"/>
+        <path d="M150 128 L200 170 L250 128" fill="#b9cfee" opacity=".55"/>
+        <g fill="#fff"><path d="M300 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/><path d="M90 70 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" opacity=".7"/><path d="M320 270 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3z" opacity=".6"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="over">What we do</span>
+      <h2>Fine jewelry services</h2>
+      <p>Bring in a piece, a family heirloom or just an idea.</p>
+      <div class="rule"></div>
+    </div>
+    <div class="svc">
+      <article><svg viewBox="0 0 48 48"><circle cx="24" cy="30" r="12"/><path d="M18 14h12l4 4-10 6-10-6z"/></svg><h3>Custom engagement rings</h3><p>Design a ring that's one of a kind, made around your stone, your budget and your story.</p></article>
+      <article><svg viewBox="0 0 48 48"><path d="M10 38 30 18M28 10l10 10-6 6-10-10z"/><path d="M8 40l4-4"/></svg><h3>Jewelry repair</h3><p>Repairs for rings, chains and other treasured pieces, handled with care.</p></article>
+      <article><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="13"/><path d="M6 24h6M36 24h6M24 6v6M24 36v6"/></svg><h3>Ring resizing</h3><p>Walk-in resizing so your ring fits comfortably again.</p></article>
+      <article><svg viewBox="0 0 48 48"><path d="M24 6l4 10 10 4-10 4-4 10-4-10-10-4 10-4z"/><path d="M38 32l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg><h3>Cleaning</h3><p>Bring back the sparkle with professional jewelry cleaning.</p></article>
+      <article><svg viewBox="0 0 48 48"><rect x="10" y="8" width="28" height="34" rx="2"/><path d="M16 18h16M16 25h16M16 32h10"/></svg><h3>Appraisals</h3><p>Jewelry appraisals, including for insurance purposes.</p></article>
+      <article><svg viewBox="0 0 48 48"><path d="M8 20 24 8l16 12-16 20z"/><path d="M8 20h32M18 20l6 20 6-20M16 20l8-12 8 12"/></svg><h3>Vintage &amp; antique</h3><p>Vintage and antique pieces, plus a fair offer on old gold you no longer wear.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="custom" id="custom">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin-bottom:28px"><span class="over">Custom design</span><h2>From an idea to a ring you'll wear for life</h2></div>
+      <ol class="steps">
+        <li><div><b>Start with a conversation</b><span>Stop in or call to talk through ideas, inspiration photos and budget.</span></div></li>
+        <li><div><b>Design together</b><span>Work one-on-one with the jeweler to choose the stone, metal and setting.</span></div></li>
+        <li><div><b>Crafted for you</b><span>Your piece is made to your design, then fitted and finished.</span></div></li>
+      </ol>
+    </div>
+    <div class="gem-panel">
+      <svg viewBox="0 0 120 100" aria-hidden="true"><path d="M20 34 L40 12 H80 L100 34 L60 92 Z" fill="none" stroke="#e6cf8f" stroke-width="2"/><path d="M20 34 H100 M40 12 L50 34 L60 12 L70 34 L80 12 M50 34 L60 92 L70 34" fill="none" stroke="#e6cf8f" stroke-width="1.4"/></svg>
+      <h3>Have something in mind?</h3>
+      <p>Call to set up a time to sit down with the jeweler.</p>
+      <a class="btn btn-gold" href="tel:+13032330066">(303) 233-0066</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <div class="sec-head" style="margin-bottom:18px"><span class="over">About</span><h2>A neighborhood jeweler you can talk to</h2></div>
+      <p>FJR Jewelers is a small, independently owned jewelry store on West Colfax Avenue, on the Lakewood–Denver line. Customers work directly with the jeweler, whether they're designing a custom piece, getting a ring resized or bringing in a family heirloom for repair.</p>
+      <p>Reviewers often mention fair pricing, custom work and appraisals, and they name Angel, the jeweler, when they talk about their custom pieces.</p>
+    </div>
+    <div class="score">
+      <b>4.7</b>
+      <span class="stars" aria-label="4.7 out of 5 stars">★★★★★</span>
+      <span>56 reviews on Google</span>
+      <div class="praise"><em>Fair prices</em><em>Custom design</em><em>Appraisals</em><em>Old gold buying</em></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit" style="background:var(--sand)">
+  <div class="wrap">
+    <div class="sec-head"><span class="over">Visit</span><h2>Find the store</h2><p>8790 W Colfax Ave, Suite 101, Lakewood.</p></div>
+    <div class="visit">
+      <div class="map"><iframe title="Map to FJR Jewelers, 8790 W Colfax Ave Ste 101, Lakewood, CO" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=8790%20W%20Colfax%20Ave%20Ste%20101%2C%20Lakewood%2C%20CO%2080215&amp;output=embed"></iframe></div>
+      <div class="card">
+        <h3>Store hours</h3>
+        <table class="hours">
+          <tr><td>Monday</td><td>10:30 am – 6:00 pm</td></tr>
+          <tr><td>Tuesday – Friday</td><td>10:30 am – 5:00 pm</td></tr>
+          <tr><td>Saturday</td><td>11:00 am – 4:00 pm</td></tr>
+          <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+        </table>
+        <div class="info">
+          <a href="tel:+13032330066"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(303) 233-0066</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=8790%20W%20Colfax%20Ave%20Ste%20101%2C%20Lakewood%2C%20CO%2080215" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>8790 W Colfax Ave, Suite 101<br>Lakewood, CO 80215</a>
+        </div>
+        <p class="note">Call ahead around holidays to confirm hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <div class="sec-head" style="margin-bottom:24px"><span class="over">Consultation</span><h2>Tell us about your piece</h2><p>Custom design, repair or appraisal: send a few details and the shop will follow up.</p></div>
+      <form id="f" novalidate>
+        <div class="row2">
+          <label>Name<input name="name" autocomplete="name"></label>
+          <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>I'm interested in
+          <select name="svc"><option>Custom engagement ring</option><option>Custom design</option><option>Repair</option><option>Ring resizing</option><option>Appraisal</option><option>Selling old gold</option><option>Something else</option></select>
+        </label>
+        <label>Details<textarea name="msg"></textarea></label>
+        <button class="btn btn-gold" type="submit">Send request</button>
+        <p class="ok" id="ok" role="status">Thank you! This is a preview page, so the form isn't connected yet. Please call (303) 233-0066.</p>
+      </form>
+    </div>
+    <aside class="side">
+      <h3>Prefer to call?</h3>
+      <p>Talk to the shop directly about your piece, or stop by during store hours.</p>
+      <a class="btn btn-gold" href="tel:+13032330066">(303) 233-0066</a>
+      <p style="margin-top:22px;margin-bottom:0;font-size:15px">Mon 10:30–6 · Tue–Fri 10:30–5 · Sat 11–4</p>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">FJR Jewelers</b><br>8790 W Colfax Ave Ste 101, Lakewood, CO 80215 · <a href="tel:+13032330066">(303) 233-0066</a></div>
+    <div>Independently owned</div>
+    <p class="disclaimer">Concept preview prepared for FJR Jewelers by Buildwell Partners. Not the business's official website.</p>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a class="btn btn-navy" href="tel:+13032330066">Call now</a>
+  <a class="btn btn-gold" href="#contact">Consultation</a>
+</div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});
+</script>
+</body>
+</html>
