@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Carnicería La Sierra | Mexican Butcher Shop &amp; Kitchen on W Alameda, Denver</title>
+<meta name="description" content="Carnicería La Sierra, a Westwood butcher shop and small kitchen at 3170 W Alameda Ave, Denver. Fresh and marinated meats, chicharrones, menudo and tamales. Open daily. Call (303) 935-6293.">
+<meta name="theme-color" content="#7a1d14">
+<style>
+@font-face{font-family:"Alfa Slab One";src:url(fonts/alfa-slab-one-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(fonts/work-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{
+  --red:#b3261e;--red-d:#7a1d14;--cream:#fbf3e4;--cream2:#f3e5c9;--ink:#2a1a12;--muted:#6b5446;
+  --green:#1f6b45;--gold:#e8a317;--pink:#e5578a;--max:1160px;--r:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Work Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;padding-bottom:80px}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,.slab{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:.005em}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 12px;z-index:99}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.papel{height:26px;background:
+  linear-gradient(135deg,transparent 0 50%,var(--cream) 50%) 0 100%/26px 13px repeat-x,
+  linear-gradient(90deg,var(--pink) 0 25%,var(--gold) 25% 50%,var(--green) 50% 75%,var(--red) 75%) 0 0/260px 100%}
+
+header.nav{position:sticky;top:0;z-index:50;background:var(--red-d);color:#fff;box-shadow:0 2px 0 rgba(0,0,0,.08)}
+header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-mark{width:44px;height:44px;flex:none}
+.brand b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:20px;line-height:1;display:block}
+.brand small{display:block;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#ffd98a;font-weight:600;margin-top:4px}
+.nav-links{display:none;list-style:none;gap:26px}
+.nav-links a{text-decoration:none;font-weight:600;font-size:15px;color:#ffe9dc}
+.nav-links a:hover{color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:700;text-decoration:none;border-radius:999px;padding:14px 24px;font-size:16px;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-gold{background:var(--gold);color:#2a1a12}
+.btn-gold:hover{background:#f3b532}
+.btn-red{background:var(--red);color:#fff}
+.btn-red:hover{background:var(--red-d)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-sm{padding:10px 16px;font-size:15px;white-space:nowrap}
+
+.hero{background:radial-gradient(800px 420px at 85% 20%,rgba(232,163,23,.25),transparent 60%),linear-gradient(160deg,var(--red) 0%,var(--red-d) 75%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.07) 1.5px,transparent 1.5px);background-size:22px 22px;pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:grid;gap:36px;padding-top:56px;padding-bottom:72px;align-items:center}
+.kicker{display:inline-block;background:rgba(0,0,0,.18);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.04em}
+.hero h1{font-size:clamp(42px,8.5vw,84px);margin:18px 0 18px}
+.hero h1 span{color:#ffd98a}
+.lead{font-size:clamp(17px,2.2vw,20px);color:#ffe9dc;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.meta{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:30px;color:#ffe9dc;font-size:15px}
+.meta b{color:#fff}
+.stars{color:#ffd24a;letter-spacing:2px}
+
+.cow-card{background:var(--cream);color:var(--ink);border-radius:24px;padding:28px;box-shadow:0 30px 60px rgba(0,0,0,.28);transform:rotate(1.5deg);max-width:460px;justify-self:center;width:100%;border:6px solid #fff}
+.cow-card svg{width:100%;height:auto}
+.cow-card p{font-family:"Alfa Slab One",serif;text-align:center;font-size:22px;color:var(--red-d);margin-top:10px}
+.cow-card small{display:block;text-align:center;color:var(--muted);font-size:14px}
+
+section{padding:78px 0}
+.sec-head{max-width:700px;margin-bottom:38px}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+.sec-head h2{font-size:clamp(32px,5vw,50px);margin:10px 0 14px;color:var(--red-d)}
+.sec-head p{color:var(--muted)}
+
+.counter{display:grid;gap:18px}
+.item{background:#fff;border-radius:var(--r);padding:26px;border:1px solid #ecdcc0;position:relative}
+.item .ico{width:54px;height:54px;border-radius:14px;display:grid;place-items:center;margin-bottom:14px}
+.item .ico svg{width:30px;height:30px}
+.item h3{font-size:23px;color:var(--ink);margin-bottom:6px}
+.item p{color:var(--muted);font-size:16px}
+.item .es{font-style:italic;color:var(--red);font-weight:600;font-size:14px;display:block;margin-bottom:6px}
+
+.band{background:var(--green);color:#fff}
+.band .wrap{display:grid;gap:28px;align-items:center}
+.band h2{font-size:clamp(28px,4.4vw,42px);color:#fff}
+.band p{color:#d9efe2}
+.band .tip{background:rgba(255,255,255,.1);border:1px dashed rgba(255,255,255,.45);border-radius:16px;padding:22px}
+.band .tip b{display:block;font-family:"Alfa Slab One",serif;font-weight:400;font-size:22px;color:#ffd98a;margin-bottom:6px}
+
+.about{display:grid;gap:34px;align-items:start}
+.about p{margin-bottom:16px;color:#4a372b}
+.press{display:grid;gap:14px}
+.press div{background:#fff;border-left:6px solid var(--gold);border-radius:10px;padding:18px 20px}
+.press b{display:block;font-size:17px}
+.press span{color:var(--muted);font-size:15px}
+
+.rating{background:var(--cream2)}
+.rating .wrap{display:grid;gap:26px;align-items:center}
+.big{display:flex;align-items:center;gap:20px}
+.big b{font-family:"Alfa Slab One",serif;font-weight:400;font-size:86px;line-height:1;color:var(--red-d)}
+.big .stars{font-size:26px;color:var(--gold)}
+.big span{display:block;color:var(--muted)}
+.praise{display:grid;gap:12px}
+.praise div{background:#fff;border-radius:12px;padding:16px 18px;font-weight:600}
+.praise div span{display:block;font-weight:400;color:var(--muted);font-size:15px}
+
+.visit{display:grid;gap:22px}
+.map{border-radius:var(--r);overflow:hidden;border:4px solid #fff;box-shadow:0 10px 30px rgba(122,29,20,.12);min-height:320px;background:#eee}
+.map iframe{width:100%;height:100%;min-height:340px;border:0;display:block}
+.card{background:#fff;border-radius:var(--r);padding:26px;border:1px solid #ecdcc0}
+.card h3{font-size:24px;color:var(--red-d);margin-bottom:12px}
+.hours{width:100%;border-collapse:collapse}
+.hours td{padding:10px 0;border-bottom:1px dashed #e2cfae}
+.hours td:last-child{text-align:right;font-weight:700}
+.info{display:grid;gap:12px;margin-top:20px}
+.info a{display:flex;gap:12px;text-decoration:none;align-items:flex-start}
+.info svg{width:20px;height:20px;flex:none;stroke:var(--red);fill:none;stroke-width:2;margin-top:3px}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+
+.contact{display:grid;gap:28px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:14px}
+input,textarea,select{width:100%;font:inherit;font-size:16px;margin-top:6px;padding:13px 14px;border:1px solid #d9c4a0;border-radius:10px;background:#fff;color:var(--ink)}
+textarea{min-height:120px;resize:vertical}
+.row2{display:grid;gap:14px}
+.ok{display:none;background:#e7f5ec;border:1px solid #9fd1b3;color:#14532d;padding:14px;border-radius:10px}
+.side{background:var(--red-d);color:#fff;border-radius:var(--r);padding:28px;align-self:start}
+.side h3{font-size:26px;margin-bottom:10px}
+.side p{color:#ffe9dc;margin-bottom:18px}
+.side a.soc{display:inline-flex;align-items:center;gap:10px;color:#fff;font-weight:600;margin-top:16px}
+.side a.soc svg{width:22px;height:22px}
+
+footer{background:var(--ink);color:#d9c9b9;padding:38px 0 26px;font-size:15px}
+footer .wrap{display:grid;gap:14px}
+footer a{color:#fff}
+.disclaimer{font-size:12.5px;color:#a8968a;border-top:1px solid rgba(255,255,255,.12);padding-top:16px}
+
+.mobile-call{position:fixed;left:12px;right:12px;bottom:12px;z-index:60;display:flex;gap:10px}
+.mobile-call .btn{flex:1;box-shadow:0 10px 26px rgba(0,0,0,.3)}
+
+@media (min-width:720px){
+  .counter{grid-template-columns:repeat(2,1fr)}
+  .row2{grid-template-columns:1fr 1fr}
+}
+@media (min-width:980px){
+  .nav-links{display:flex}
+  .hero .wrap{grid-template-columns:1.15fr .85fr;padding-top:78px;padding-bottom:96px}
+  .counter{grid-template-columns:repeat(3,1fr)}
+  .band .wrap{grid-template-columns:1.2fr .8fr}
+  .about{grid-template-columns:1.1fr .9fr}
+  .rating .wrap{grid-template-columns:.8fr 1.2fr}
+  .praise{grid-template-columns:repeat(3,1fr)}
+  .visit{grid-template-columns:1.2fr .8fr}
+  .contact{grid-template-columns:1.2fr .8fr}
+  .mobile-call{display:none}
+  body{padding-bottom:0}
+  footer .wrap{grid-template-columns:1fr auto}
+  .disclaimer{grid-column:1/-1}
+}
+.lbl{display:none}
+.brand b{white-space:nowrap}
+@media (max-width:420px){.btn-sm .num{display:none}.btn-sm .lbl{display:inline}.brand small{letter-spacing:.12em}}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"ButcherShop",
+  "name":"Carnicería La Sierra",
+  "telephone":"+1-303-935-6293",
+  "address":{"@type":"PostalAddress","streetAddress":"3170 W Alameda Ave","addressLocality":"Denver","addressRegion":"CO","postalCode":"80219","addressCountry":"US"},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"08:00","closes":"20:45"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"19:45"}
+  ],
+  "sameAs":["https://www.instagram.com/lasierradenver"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.3","reviewCount":"258"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="papel" aria-hidden="true"></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Carnicería La Sierra home">
+      <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+        <circle cx="24" cy="24" r="23" fill="#fbf3e4"/>
+        <path d="M6 34 L17 18 L23 26 L29 14 L42 34 Z" fill="#1f6b45"/>
+        <path d="M29 14 L33 20 L30 21 L27 18 Z" fill="#fff"/>
+        <path d="M6 34 H42" stroke="#b3261e" stroke-width="3"/>
+      </svg>
+      <span><b>La Sierra</b><small>Carnicería · Denver</small></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#counter">Meat counter</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#visit">Hours &amp; map</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-gold btn-sm" href="tel:+13039356293">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+      <span class="num">(303) 935-6293</span><span class="lbl">Call</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Carnicería · Cocina · Westwood, Denver</span>
+      <h1>Fresh meat.<br><span>Real flavor.</span></h1>
+      <p class="lead">Your neighborhood Mexican butcher shop on West Alameda, with a full meat counter, house-marinated meats and a little kitchen in the back serving chicharrones, menudo and tamales.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="tel:+13039356293">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>
+          Call to order
+        </a>
+        <a class="btn btn-ghost" href="#visit">Hours &amp; directions</a>
+      </div>
+      <div class="meta">
+        <span><span class="stars" aria-hidden="true">★★★★</span> <b>4.3</b> from 258 reviews</span>
+        <span>Open <b>7 days</b> from 8 am</span>
+      </div>
+    </div>
+    <div class="cow-card" aria-hidden="true">
+      <svg viewBox="0 0 300 200">
+        <ellipse cx="150" cy="186" rx="120" ry="8" fill="#e8d6b4"/>
+        <rect x="70" y="70" width="150" height="80" rx="38" fill="#fff" stroke="#2a1a12" stroke-width="5"/>
+        <path d="M95 78 q14 -6 22 8 q4 16 -14 18 q-16 -2 -8 -26z" fill="#2a1a12"/>
+        <path d="M160 110 q20 -8 30 6 q2 18 -20 18 q-18 -4 -10 -24z" fill="#2a1a12"/>
+        <rect x="86" y="140" width="16" height="40" rx="6" fill="#fff" stroke="#2a1a12" stroke-width="5"/>
+        <rect x="186" y="140" width="16" height="40" rx="6" fill="#fff" stroke="#2a1a12" stroke-width="5"/>
+        <path d="M220 96 q24 -4 36 -26" fill="none" stroke="#2a1a12" stroke-width="5" stroke-linecap="round"/>
+        <rect x="24" y="58" width="70" height="60" rx="26" fill="#fff" stroke="#2a1a12" stroke-width="5"/>
+        <rect x="22" y="92" width="52" height="30" rx="14" fill="#e5578a" stroke="#2a1a12" stroke-width="5"/>
+        <circle cx="38" cy="106" r="3.5" fill="#2a1a12"/><circle cx="56" cy="106" r="3.5" fill="#2a1a12"/>
+        <circle cx="46" cy="78" r="5" fill="#2a1a12"/><circle cx="74" cy="78" r="5" fill="#2a1a12"/>
+        <path d="M28 60 q-14 -14 -4 -22" fill="none" stroke="#2a1a12" stroke-width="5" stroke-linecap="round"/>
+        <path d="M88 58 q12 -14 4 -22" fill="none" stroke="#2a1a12" stroke-width="5" stroke-linecap="round"/>
+      </svg>
+      <p>¡Bienvenidos!</p>
+      <small>Look for the famous cow on W Alameda</small>
+    </div>
+  </div>
+</section>
+
+<section id="counter">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">At the counter &amp; in the kitchen</span>
+      <h2>What brings people in</h2>
+      <p>Stop by the meat counter for your cuts, or grab something hot from the kitchen while you shop.</p>
+    </div>
+    <div class="counter">
+      <article class="item">
+        <div class="ico" style="background:#fde6e3"><svg viewBox="0 0 24 24" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4c3 0 6 3 5 7-1 5-7 9-12 9-3 0-5-2-5-4 0-4 4-4 5-7 1-3 3-5 7-5z"/><circle cx="15" cy="9" r="2"/></svg></div>
+        <span class="es">Carnes frescas</span><h3>Meat counter</h3><p>A full butcher counter with fresh cuts for the grill, the stew pot and the weekly family meal.</p>
+      </article>
+      <article class="item">
+        <div class="ico" style="background:#fff1d6"><svg viewBox="0 0 24 24" fill="none" stroke="#c2830a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 4 6 6 6 11a6 6 0 0 1-12 0c0-5 3-7 6-11z"/><path d="M12 12c1 2 2 3 2 4a2 2 0 0 1-4 0c0-1 1-2 2-4z"/></svg></div>
+        <span class="es">Carnes marinadas</span><h3>Marinated meats</h3><p>Seasoned and marinated meats, ready to take home and cook.</p>
+      </article>
+      <article class="item">
+        <div class="ico" style="background:#e2f1e8"><svg viewBox="0 0 24 24" fill="none" stroke="#1f6b45" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11h18a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8z"/><path d="M8 7c0-2 2-2 2-4M12 7c0-2 2-2 2-4M16 7c0-2 2-2 2-4"/></svg></div>
+        <span class="es">Cocina</span><h3>Chicharrones, menudo &amp; tamales</h3><p>Hot food from the small kitchen in the back, a favorite with regulars.</p>
+      </article>
+      <article class="item">
+        <div class="ico" style="background:#fbe3ee"><svg viewBox="0 0 24 24" fill="none" stroke="#c0396e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 0 1-8 0"/></svg></div>
+        <span class="es">Tiendita</span><h3>Market essentials</h3><p>Dulces, sodas and everyday household items, so you can pick up the basics with your meat.</p>
+      </article>
+      <article class="item">
+        <div class="ico" style="background:#fde6e3"><svg viewBox="0 0 24 24" fill="none" stroke="#b3261e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/></svg></div>
+        <span class="es">Ofertas</span><h3>Weekly specials</h3><p>The shop runs weekly deals on cuts. Call or stop by to ask what's on special this week.</p>
+      </article>
+      <article class="item">
+        <div class="ico" style="background:#fff1d6"><svg viewBox="0 0 24 24" fill="none" stroke="#c2830a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></div>
+        <span class="es">Pedidos</span><h3>Feeding a crowd?</h3><p>Planning a carne asada or a party? Call ahead and talk to the counter about what you need.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div>
+      <h2>Meat shopping the way it should be</h2>
+      <p style="margin-top:12px">Skip the plastic-wrapped trays. At La Sierra you talk to a real butcher, pick your cuts and grab lunch on the way out.</p>
+    </div>
+    <div class="tip"><b>Insider tip</b>Follow <a href="https://www.instagram.com/lasierradenver" target="_blank" rel="noopener" style="color:#fff;font-weight:700">@lasierradenver</a> on Instagram for news from the shop.</div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <span class="eyebrow">Nuestra carnicería</span>
+      <div class="sec-head" style="margin-bottom:18px"><h2>A Westwood favorite</h2></div>
+      <p>Carnicería La Sierra is an unassuming neighborhood butcher shop on West Alameda Avenue, with a small cafeteria-style kitchen in the back. It's the kind of place regulars come back to every week for their meat, a plate of something hot and a few things for the house.</p>
+      <p>You can't miss it: the building's cow artwork has become a local landmark that people talk about.</p>
+    </div>
+    <div class="press">
+      <div><b>Featured in 303 Magazine</b><span>Included in its roundup of Latin markets and carnicerías worth checking out in Denver.</span></div>
+      <div><b>Featured in Westword</b><span>Named among Denver spots where you can get your tacos and your groceries in one stop.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="rating">
+  <div class="wrap">
+    <div class="big">
+      <b>4.3</b>
+      <div><span class="stars" aria-label="4.3 out of 5 stars">★★★★</span><span>from 258 customer reviews</span></div>
+    </div>
+    <div class="praise">
+      <div>The meat counter<span>Fresh cuts and a counter people trust.</span></div>
+      <div>The kitchen<span>Chicharrones, menudo and tamales.</span></div>
+      <div>Neighborhood feel<span>A long-time local stop in Westwood.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="visit">
+  <div class="wrap">
+    <div class="sec-head"><span class="eyebrow">Visítanos</span><h2>Hours &amp; directions</h2><p>3170 W Alameda Ave, Denver, just west of Federal Blvd.</p></div>
+    <div class="visit">
+      <div class="map"><iframe title="Map to Carnicería La Sierra, 3170 W Alameda Ave, Denver" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=3170%20W%20Alameda%20Ave%2C%20Denver%2C%20CO%2080219&amp;output=embed"></iframe></div>
+      <div class="card">
+        <h3>Horario</h3>
+        <table class="hours">
+          <tr><td>Monday – Saturday</td><td>8:00 am – 8:45 pm</td></tr>
+          <tr><td>Sunday</td><td>8:00 am – 7:45 pm</td></tr>
+        </table>
+        <div class="info">
+          <a href="tel:+13039356293"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg>(303) 935-6293</a>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=3170%20W%20Alameda%20Ave%2C%20Denver%2C%20CO%2080219" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>3170 W Alameda Ave<br>Denver, CO 80219</a>
+        </div>
+        <p class="note">Hours can change on holidays. Call ahead to confirm.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="background:var(--cream2)">
+  <div class="wrap contact">
+    <div>
+      <div class="sec-head" style="margin-bottom:22px"><span class="eyebrow">Contacto</span><h2>Questions or a big order?</h2><p>Send a note about what you need, or just call the shop.</p></div>
+      <form id="f" novalidate>
+        <div class="row2">
+          <label>Name / Nombre<input name="name" autocomplete="name"></label>
+          <label>Phone / Teléfono<input name="phone" type="tel" autocomplete="tel"></label>
+        </div>
+        <label>What can we help with? / ¿En qué le ayudamos?<textarea name="msg"></textarea></label>
+        <button class="btn btn-red" type="submit">Send / Enviar</button>
+        <p class="ok" id="ok" role="status">Thanks! This is a preview page, so the form isn't connected yet. Please call (303) 935-6293.</p>
+      </form>
+    </div>
+    <aside class="side">
+      <h3>Call the counter</h3>
+      <p>The quickest way to ask about cuts, specials or a big order.</p>
+      <a class="btn btn-gold" href="tel:+13039356293">(303) 935-6293</a><br>
+      <a class="soc" href="https://www.instagram.com/lasierradenver" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@lasierradenver</a>
+    </aside>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b style="color:#fff">Carnicería La Sierra</b><br>3170 W Alameda Ave, Denver, CO 80219 · <a href="tel:+13039356293">(303) 935-6293</a></div>
+    <div><a href="https://www.instagram.com/lasierradenver" target="_blank" rel="noopener">Instagram</a></div>
+    <p class="disclaimer">Concept preview prepared for Carnicería La Sierra by Buildwell Partners. Not the business's official website.</p>
+  </div>
+</footer>
+
+<div class="mobile-call">
+  <a class="btn btn-red" href="tel:+13039356293">Call now</a>
+  <a class="btn btn-gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=3170%20W%20Alameda%20Ave%2C%20Denver%2C%20CO%2080219">Directions</a>
+</div>
+<script>
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();document.getElementById('ok').style.display='block';});
+</script>
+</body>
+</html>
